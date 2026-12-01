@@ -5,4 +5,6 @@ interface Preferences {
     fun getToastDesign(): String
     fun saveSoundSwitch(boolean: Boolean)
     fun getSoundSwitch(): Boolean
+    fun getExam13Changes(): Boolean
+    fun setExam13Changes(boolean: Boolean)
 }

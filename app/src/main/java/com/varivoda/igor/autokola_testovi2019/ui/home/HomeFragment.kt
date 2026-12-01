@@ -1,11 +1,16 @@
 package com.varivoda.igor.autokola_testovi2019.ui.home
 
+import android.Manifest
+import android.content.Context
+import android.os.Build
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.activity.addCallback
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.app.NotificationManagerCompat
 import androidx.databinding.DataBindingUtil
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.LifecycleOwner
@@ -31,7 +36,10 @@ class HomeFragment : Fragment() {
    // private lateinit var mainViewModelFactory: MainViewModelFactory
 
     private val homeAdapter = HomeAdapter(HomeClickListener { id ->
-        findNavController().navigate(HomeFragmentDirections.actionHomeFragmentToTestFragment(id))
+        try {
+            findNavController().navigate(HomeFragmentDirections.actionHomeFragmentToTestFragment(id))
+        }catch (ex: Exception){
+        }
     })
 
     override fun onCreateView(
@@ -42,6 +50,16 @@ class HomeFragment : Fragment() {
         binding = DataBindingUtil.inflate(inflater,R.layout.fragment_home, container, false)
         binding.viewModel = viewModel
         return binding.root
+    }
+
+    override fun onAttach(context: Context) {
+        super.onAttach(context)
+        if(Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU){
+            if(!NotificationManagerCompat.from(context).areNotificationsEnabled()){
+                registerForActivityResult(ActivityResultContracts.RequestPermission()){}
+                    .launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
+        }
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {

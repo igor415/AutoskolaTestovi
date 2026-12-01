@@ -10,8 +10,9 @@ import com.varivoda.igor.autokola_testovi2019.data.dao.TestDao
 import com.varivoda.igor.autokola_testovi2019.data.entity.QuestionEntity
 import com.varivoda.igor.autokola_testovi2019.data.entity.TestEntity
 import com.varivoda.igor.autokola_testovi2019.data.model.InitialDatabaseData
+import java.io.File
 
-@Database(entities = [TestEntity::class, QuestionEntity::class], version = 5, exportSchema = false)
+@Database(entities = [TestEntity::class, QuestionEntity::class], version = 8, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
 
     abstract val testDao: TestDao
@@ -29,14 +30,14 @@ abstract class AppDatabase : RoomDatabase() {
                     instance = Room.databaseBuilder(
                         context.applicationContext,
                         AppDatabase::class.java,
-                        "autoskola.db"
+                        "autoskolaNova.db"
                     ).addCallback(object: RoomDatabase.Callback(){
                         override fun onCreate(db: SupportSQLiteDatabase) {
                             super.onCreate(db)
                             InitialDatabaseData().fill(db)
-
-
                         }
+
+
                     })
                         .fallbackToDestructiveMigration()
                         .build()

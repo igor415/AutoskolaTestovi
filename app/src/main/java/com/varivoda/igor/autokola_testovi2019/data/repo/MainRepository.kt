@@ -13,8 +13,8 @@ class MainRepository(private val testDao: TestDao,
                      private val questionDao: QuestionDao) : MainRepositoryInterface {
 
 
-    override suspend fun getAllTests(): List<TestEntity>{
-        return testDao.getAllTests()
+    override suspend fun getAllTests(): MutableList<TestEntity>{
+        return testDao.getAllTests().toMutableList()
     }
 
     override suspend fun getQuestionListForTestId(testId: Int): List<QuestionEntity> {

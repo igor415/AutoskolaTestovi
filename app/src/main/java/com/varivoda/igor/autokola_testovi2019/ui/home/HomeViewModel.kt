@@ -29,6 +29,7 @@ class HomeViewModel(private val mainRepositoryInterface: MainRepositoryInterface
         _testsLoading.value = true
         viewModelScope.launch {
             val list = mainRepositoryInterface.getAllTests()
+            //list.add(TestEntity(9))
             _allTests.value = list
             _testsLoading.value = false
         }

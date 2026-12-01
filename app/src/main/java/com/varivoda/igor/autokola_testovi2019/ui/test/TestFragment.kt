@@ -105,7 +105,7 @@ class TestFragment : Fragment() {
         try {
             var adRequest = AdRequest.Builder().build()
 
-            InterstitialAd.load(requireContext(),"ca-app-pub-3940256099942544/1033173712", adRequest, object : InterstitialAdLoadCallback() {
+            InterstitialAd.load(requireContext(),"ca-app-pub-3757299167176644/1907639899", adRequest, object : InterstitialAdLoadCallback() {
                 override fun onAdFailedToLoad(adError: LoadAdError) {
                     mInterstitialAd = null
                 }
@@ -156,7 +156,7 @@ class TestFragment : Fragment() {
                 "drawable",
                 requireActivity().packageName
             ))
-            if(it.first.ordinalNumber in listOf(7,15,25,34)){
+            if(it.first.ordinalNumber in listOf(7,15,22,29,35)){
                 if (mInterstitialAd != null) {
                     mInterstitialAd?.show(requireActivity())
                     loadInterstitial()

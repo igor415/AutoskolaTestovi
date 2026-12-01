@@ -21,4 +21,13 @@ class PreferencesImpl(private val sharedPreferences: SharedPreferences): Prefere
         return sharedPreferences.getBoolean("SoundSwitch",false)
     }
 
+    override fun getExam13Changes(): Boolean {
+        return sharedPreferences.getBoolean("getExam13Changes",true)
+    }
+
+    override fun setExam13Changes(boolean: Boolean) {
+        sharedPreferences.edit().putBoolean("getExam13Changes", boolean).apply()
+
+    }
+
 }

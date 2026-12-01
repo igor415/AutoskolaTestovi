@@ -18,11 +18,11 @@ class SplashAnimation {
         animator.startDelay = 1500
         animator.duration = 800
         animator.addListener(object: AnimatorListenerAdapter(){
-            override fun onAnimationStart(animation: Animator?) {
+            override fun onAnimationStart(animation: Animator) {
 
             }
 
-            override fun onAnimationEnd(animation: Animator?) {
+            override fun onAnimationEnd(animation: Animator) {
                 doEndWork.invoke()
             }
         })
@@ -50,7 +50,7 @@ class SplashAnimation {
 
         rotateAnimator.addListener(object: AnimatorListenerAdapter(){
 
-            override fun onAnimationEnd(animation: Animator?) {
+            override fun onAnimationEnd(animation: Animator) {
                 rotateAnimatorReverse.start()
             }
         })

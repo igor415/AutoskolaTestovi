@@ -37,7 +37,7 @@ class AdviceFragment : Fragment() {
         }
         adView = AdView(requireContext())
         binding.adViewContainer.addView(adView)
-        adView.adUnitId = "ca-app-pub-3940256099942544/6300978111"
+        adView.adUnitId = "ca-app-pub-3757299167176644/3984962955"
         loadBanner()
     }
 
