@@ -8,6 +8,9 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.databinding.DataBindingUtil
 import androidx.navigation.NavController
 import androidx.navigation.Navigation
@@ -28,6 +31,24 @@ class MainActivity : AppCompatActivity() {
 
         navController = Navigation.findNavController(this, R.id.myNavHostFragment)
 
+        navController?.addOnDestinationChangedListener { _, destination, _ ->
+            binding.bottomLayout.visibility =
+                when (destination.id) {
+                    R.id.testFragment, R.id.splashFragment -> View.GONE
+                    else -> View.VISIBLE
+                }
+        }
+        //kod koji rjesava edge to edge problem, dodaje insets gore i dole, te stavi bijele ikone u status baru
+        val windowInsetsController = WindowCompat.getInsetsController(window, window.decorView)
+        windowInsetsController.isAppearanceLightStatusBars = false
+         windowInsetsController.isAppearanceLightNavigationBars = false
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { view, windowInsets ->
+              val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
+
+           view.setPadding(insets.left, insets.top, insets.right, insets.bottom)
+            windowInsets
+
+        }
         binding.advice.setOnClickListener {
             if(lastSelected != binding.adviceParent){
                 changeSelectedLayout(binding.advice)

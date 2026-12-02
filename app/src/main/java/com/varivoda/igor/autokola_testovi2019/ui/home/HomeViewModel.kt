@@ -21,7 +21,7 @@ class HomeViewModel(private val mainRepositoryInterface: MainRepositoryInterface
     private val _allTests = MutableLiveData<List<TestEntity>>()
     private val _testsLoading = MutableLiveData<Boolean>()
 
-    val allTestsModified = Transformations.map(allTests){tests ->
+    val allTestsModified = allTests.map { tests ->
         tests.map { "Ispit ${it.id}" }
     }
 

@@ -49,7 +49,6 @@ class TestFragment : Fragment() {
     ): View? {
         // Inflate the layout for this fragment
         binding = DataBindingUtil.inflate(inflater, R.layout.fragment_test, container, false)
-        binding.lifecycleOwner = this
         binding.viewModel = viewModel
         preferences = (requireContext().applicationContext as App).preferences
         return binding.root
@@ -57,12 +56,16 @@ class TestFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        binding.lifecycleOwner = viewLifecycleOwner
         viewModel.getQuestionListForTestId(TestFragmentArgs.fromBundle(requireArguments()).testId)
-        mediaPlayerHelper = MediaPlayerHelper(this.lifecycle, requireContext())
+        mediaPlayerHelper = MediaPlayerHelper(viewLifecycleOwner.lifecycle, requireContext())
         observeElapsedTime()
         observeCurrentQuestion()
         observeIsLastQuestion()
         observeQuestionResult()
+        viewModel.rightAnswerShowing.observe(viewLifecycleOwner) { showing ->
+            binding.rightAnswer.visibility = if (showing == true) View.VISIBLE else View.GONE
+        }
         observeCheckBoxState()
         observeCloseTest()
         observeShowFinishState()
@@ -125,7 +128,7 @@ class TestFragment : Fragment() {
     })
 
     private fun observeQuestionResult() = viewModel.questionResult.observe(viewLifecycleOwner, Observer {
-        if(it==null) return@Observer
+        if(it==null || viewModel.rightAnswerShowing.value != true) return@Observer
         binding.rightAnswer.visibility = View.VISIBLE
         if(it.first == ""){
             if(!preferences.getSoundSwitch()) mediaPlayerHelper.correct.start()
@@ -138,7 +141,6 @@ class TestFragment : Fragment() {
             binding.rightAnswer.setTextColor(ContextCompat.getColor(requireContext(), R.color.redColorButton))
             binding.rightAnswer.setCompoundDrawablesWithIntrinsicBounds(0,R.drawable.ic_wrong_close_remove_icon_176368,0,0)
         }
-        viewModel.setRightAnswerShowing(true)
     })
 
     private fun observeIsLastQuestion() = viewModel.isLastQuestion.observe(viewLifecycleOwner, Observer {
@@ -149,14 +151,12 @@ class TestFragment : Fragment() {
     private fun observeCurrentQuestion() {
         viewModel.currentQuestion.observe(viewLifecycleOwner, Observer {
             if(it==null) return@Observer
-            binding.rightAnswer.visibility = View.GONE
-            viewModel.setRightAnswerShowing(false)
             viewModel.setImageResource(requireContext().resources.getIdentifier(
                 it.first.imageResource,
                 "drawable",
                 requireActivity().packageName
             ))
-            if(it.first.ordinalNumber in listOf(7,15,22,29,35)){
+            if(it.first.ordinalNumber in listOf(7,22,29,35)){
                 if (mInterstitialAd != null) {
                     mInterstitialAd?.show(requireActivity())
                     loadInterstitial()
@@ -184,14 +184,20 @@ class TestFragment : Fragment() {
         })
     }
 
-    override fun onPause() {
-        super.onPause()
-        (activity as? MainActivity)?.showBottomLayout()
+    override fun onDestroyView() {
+        cancelExamPopup?.dismiss()
+        cancelExamPopup = null
+        super.onDestroyView()
     }
 
-    override fun onResume() {
-        super.onResume()
-        (activity as? MainActivity)?.hideBottomLayout()
-    }
+//    override fun onPause() {
+//        super.onPause()
+//        (activity as? MainActivity)?.showBottomLayout()
+//    }
+//
+//    override fun onResume() {
+//        super.onResume()
+//        (activity as? MainActivity)?.hideBottomLayout()
+//    }
 
 }

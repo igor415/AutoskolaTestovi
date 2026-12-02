@@ -98,10 +98,10 @@ class HomeFragment : Fragment() {
         })
     }
 
-    override fun onStart() {
-        super.onStart()
-        (activity as? MainActivity)?.showBottomLayout()
-    }
+//    override fun onStart() {
+//        super.onStart()
+//        (activity as? MainActivity)?.showBottomLayout()
+//    }
 
 
 

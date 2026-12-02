@@ -29,6 +29,8 @@ class TestViewModel(
 
 
     private lateinit var timer: CountDownTimer
+    private var questionsLoaded = false
+    private var questionsLoading = false
 
 
     val currentTime: LiveData<Long>
@@ -59,7 +61,7 @@ class TestViewModel(
     private val _currentQuestion = MutableLiveData<Pair<QuestionEntity, ChoiceDTO>>()
     private val _currentTime = MutableLiveData<Long>()
     private val _imageResource = MutableLiveData<Int>()
-    val currentTimeString = Transformations.map(currentTime) { time ->
+    val currentTimeString = currentTime.map { time ->
         DateUtils.formatElapsedTime(time)
     }
     var currentQuestionId = 0
@@ -75,6 +77,7 @@ class TestViewModel(
             val correct =
                 questionList.find { it.ordinalNumber == currentQuestionId }?.correctAnswer?.split(",")
             if (correct != null) {
+                _rightAnswerShowing.value = true
                 val first = if (_checkBoxState.value!!.firstChecked) "1" else "0"
                 val second = if (_checkBoxState.value!!.secondChecked) "1" else "0"
                 val third = if (_checkBoxState.value!!.thirdChecked) "1" else "0"
@@ -100,19 +103,11 @@ class TestViewModel(
             currentQuestionId++
             if(currentQuestionId > 38){
                 _showFinishState.value = true
-            }else{
-                val item = questionList.find { it.ordinalNumber == currentQuestionId }
-                if (item != null) {
-                    val listOfChoices = item.choices.split("#")
-                    val choiceDTO = ChoiceDTO(
-                        listOfChoices[0],
-                        listOfChoices[1],
-                        if (listOfChoices.size == 3) listOfChoices[2] else ""
-                    )
-
-                   // _isLastQuestion.value = currentQuestionId == 38
-                    _currentQuestion.value = Pair(item, choiceDTO)
+                if(::timer.isInitialized){
+                    timer.cancel()
                 }
+            }else{
+                showCurrentQuestion()
             }
         }
 
@@ -129,15 +124,30 @@ class TestViewModel(
     }
 
     fun getQuestionListForTestId(testId: Int) {
+        if (questionsLoaded || questionsLoading) return
+        questionsLoading = true
         viewModelScope.launch {
-            val list = mainRepository.getQuestionListForTestId(testId)
-            questionList = list
-            /*if(list.isNotEmpty()){
-                _currentQuestion.postValue(list.first())
-            }*/
-            onConfirmClicked()
+            try {
+                questionList = mainRepository.getQuestionListForTestId(testId)
+                currentQuestionId = 1
+                showCurrentQuestion()
+                questionsLoaded = true
+            } finally {
+                questionsLoading = false
+            }
         }
+    }
 
+    private fun showCurrentQuestion() {
+        val item = questionList.find { it.ordinalNumber == currentQuestionId } ?: return
+        val listOfChoices = item.choices.split("#")
+        val choiceDTO = ChoiceDTO(
+            listOfChoices[0],
+            listOfChoices[1],
+            if (listOfChoices.size == 3) listOfChoices[2] else ""
+        )
+        _rightAnswerShowing.value = false
+        _currentQuestion.value = Pair(item, choiceDTO)
     }
 
     fun setImageResource(resource: Int){
@@ -152,10 +162,6 @@ class TestViewModel(
     }
     fun clearShowFinishState(){
         _showFinishState.value = null
-    }
-
-    fun setRightAnswerShowing(boolean: Boolean){
-        _rightAnswerShowing.value = boolean
     }
 
     fun startExam(){

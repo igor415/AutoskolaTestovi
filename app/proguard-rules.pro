@@ -1,3 +1,15 @@
+# Disable code optimization
+-dontoptimize
+
+
+# Preserve metadata
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepattributes InnerClasses,EnclosingMethod
+
+# Preserve debugging information
+-keepattributes SourceFile,LineNumberTable
+
 # Add project specific ProGuard rules here.
 # You can control the set of applied configuration files using the
 # proguardFiles setting in build.gradle.
