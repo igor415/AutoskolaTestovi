@@ -1,0 +1,854 @@
+[
+  {
+    "id": 1,
+    "category": "BASICS",
+    "question": "Koji su osnovni ciljevi prve pomoći?",
+    "choices": [
+      "Postaviti konačnu medicinsku dijagnozu",
+      "Zamijeniti bolničko liječenje",
+      "Sačuvati život, spriječiti pogoršanje stanja i pomoći oporavku do dolaska stručne pomoći."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sačuvati život, spriječiti pogoršanje stanja i pomoći oporavku do dolaska stručne pomoći."
+  },
+  {
+    "id": 2,
+    "category": "BASICS",
+    "question": "Zašto je važna sigurnost osobe koja pruža pomoć?",
+    "choices": [
+      "Pomagač se ne može ozlijediti",
+      "Sigurnost je važna samo profesionalcima",
+      "Dodatna ozljeda pomagača može povećati broj unesrećenih i onemogućiti pružanje pomoći."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dodatna ozljeda pomagača može povećati broj unesrećenih i onemogućiti pružanje pomoći."
+  },
+  {
+    "id": 3,
+    "category": "BASICS",
+    "question": "Koji je jedinstveni broj hitnih službi u Hrvatskoj?",
+    "choices": [
+      "110",
+      "118",
+      "112."
+    ],
+    "correctAnswer": 2,
+    "explanation": "112."
+  },
+  {
+    "id": 4,
+    "category": "BASICS",
+    "question": "Što treba reći dispečeru hitne službe?",
+    "choices": [
+      "Samo registraciju vozila",
+      "Samo ime pozivatelja",
+      "Navedi mjesto događaja, što se dogodilo, broj ozlijeđenih, njihovo stanje i prisutne opasnosti. Odgovaraj na pitanja dispečera."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Navedi mjesto događaja, što se dogodilo, broj ozlijeđenih, njihovo stanje i prisutne opasnosti. Odgovaraj na pitanja dispečera."
+  },
+  {
+    "id": 5,
+    "category": "BASICS",
+    "question": "Kada završiti razgovor s dispečerom?",
+    "choices": [
+      "Kada dispečer kaže da možeš završiti razgovor. Slijedi njegove upute.",
+      "Odmah nakon pozdrava",
+      "Nakon točno jedne minute"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kada dispečer kaže da možeš završiti razgovor. Slijedi njegove upute."
+  },
+  {
+    "id": 6,
+    "category": "BASICS",
+    "question": "Zašto je korisno uključiti zvučnik na telefonu?",
+    "choices": [
+      "Da se razgovor automatski snimi",
+      "Omogućuje razgovor s dispečerom dok su ruke slobodne za pružanje pomoći.",
+      "Da se poziv automatski prekine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Omogućuje razgovor s dispečerom dok su ruke slobodne za pružanje pomoći."
+  },
+  {
+    "id": 7,
+    "category": "BASICS",
+    "question": "Kako razgovarati sa svjesnom ozlijeđenom osobom?",
+    "choices": [
+      "Raspravljati o krivnji",
+      "Predstavi se, objasni što radiš, smireno razgovaraj i pitaj osobu što osjeća.",
+      "Ignorirati osobu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Predstavi se, objasni što radiš, smireno razgovaraj i pitaj osobu što osjeća."
+  },
+  {
+    "id": 8,
+    "category": "BASICS",
+    "question": "Zašto treba pratiti stanje unesrećenog do dolaska pomoći?",
+    "choices": [
+      "Samo radi zapisnika",
+      "Stanje se više ne mijenja",
+      "Stanje se može promijeniti pa je potrebno ponovno procijeniti svijest i disanje."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stanje se može promijeniti pa je potrebno ponovno procijeniti svijest i disanje."
+  },
+  {
+    "id": 9,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Što provjeriti prije prilaska mjestu sudara?",
+    "choices": [
+      "Promet, požar, dim, gorivo i druge opasnosti. Ne prilazi ako nije sigurno.",
+      "Samo broj registracije",
+      "Samo marku vozila"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Promet, požar, dim, gorivo i druge opasnosti. Ne prilazi ako nije sigurno."
+  },
+  {
+    "id": 10,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Kako upozoriti druge vozače na prometnu nesreću?",
+    "choices": [
+      "Stajati nasred prometne trake",
+      "Ako je sigurno, uključi sva četiri pokazivača smjera, koristi reflektirajući prsluk i postavi sigurnosni trokut prema prometnim propisima.",
+      "Ugasiti sva svjetla vozila"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ako je sigurno, uključi sva četiri pokazivača smjera, koristi reflektirajući prsluk i postavi sigurnosni trokut prema prometnim propisima."
+  },
+  {
+    "id": 11,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Kako organizirati pomoć ako je prisutno više osoba?",
+    "choices": [
+      "Podijeli zadatke: neka netko pozove hitne službe, drugi upozore promet ako je sigurno, a osposobljeni pomagači zbrinu ozlijeđene.",
+      "Nitko ne treba zvati pomoć",
+      "Svi trebaju obavljati isti zadatak"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Podijeli zadatke: neka netko pozove hitne službe, drugi upozore promet ako je sigurno, a osposobljeni pomagači zbrinu ozlijeđene."
+  },
+  {
+    "id": 12,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Kada je opravdano hitno izvlačenje osobe iz vozila?",
+    "choices": [
+      "Kada joj prijeti neposredna opasnost ili je nužno omogućiti postupak spašavanja života. Slijedi upute dispečera.",
+      "Samo radi udobnijeg sjedenja",
+      "Pri svakom sudaru"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kada joj prijeti neposredna opasnost ili je nužno omogućiti postupak spašavanja života. Slijedi upute dispečera."
+  },
+  {
+    "id": 13,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Zašto se ozlijeđena osoba ne izvlači rutinski iz vozila?",
+    "choices": [
+      "Nepotrebno pomicanje može pogoršati ozljede, osobito ozljede kralježnice.",
+      "Jer ozljede nikada nisu ozbiljne",
+      "Jer se vozilo ne smije otvarati"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nepotrebno pomicanje može pogoršati ozljede, osobito ozljede kralježnice."
+  },
+  {
+    "id": 14,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Kako provjeriti reagira li odrasla osoba?",
+    "choices": [
+      "Snažno protresti vrat",
+      "Politi lice vodom",
+      "Glasno joj se obrati i nježno dodirni rame. Izostanak reakcije zahtijeva hitnu procjenu i poziv pomoći."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glasno joj se obrati i nježno dodirni rame. Izostanak reakcije zahtijeva hitnu procjenu i poziv pomoći."
+  },
+  {
+    "id": 15,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Kako provjeriti normalno disanje?",
+    "choices": [
+      "Promatrati samo boju odjeće",
+      "Čekati pet minuta bez procjene",
+      "Promatraj prsni koš, slušaj i osjeti disanje najviše deset sekundi."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Promatraj prsni koš, slušaj i osjeti disanje najviše deset sekundi."
+  },
+  {
+    "id": 16,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Je li povremeno hvatanje zraka normalno disanje?",
+    "choices": [
+      "Nije. U osobe koja ne reagira može biti znak srčanog zastoja.",
+      "Da, ako je osoba odrasla",
+      "Da, uvijek"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nije. U osobe koja ne reagira može biti znak srčanog zastoja."
+  },
+  {
+    "id": 17,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Kada se koristi bočni položaj?",
+    "choices": [
+      "Kod osobe smanjene svijesti koja normalno diše i nema sumnje na traumatsku ozljedu niti potrebu za oživljavanjem. Nastavi nadzirati disanje.",
+      "Kod osobe koja ne diše normalno",
+      "Kod svake ozljede kralježnice bez procjene"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kod osobe smanjene svijesti koja normalno diše i nema sumnje na traumatsku ozljedu niti potrebu za oživljavanjem. Nastavi nadzirati disanje."
+  },
+  {
+    "id": 18,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Smije li se osobi bez svijesti dati voda?",
+    "choices": [
+      "Da, ako je voda hladna",
+      "Da, ako je količina mala",
+      "Ne. Tekućina može dospjeti u dišne putove."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Tekućina može dospjeti u dišne putove."
+  },
+  {
+    "id": 19,
+    "category": "RESUSCITATION",
+    "question": "Kada započeti oživljavanje odrasle osobe?",
+    "choices": [
+      "Tek nakon dolaska liječnika",
+      "Ako ne reagira i ne diše normalno, pozovi 112 i započni oživljavanje prema uputama dispečera.",
+      "Kod svake osobe koja normalno diše"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ako ne reagira i ne diše normalno, pozovi 112 i započni oživljavanje prema uputama dispečera."
+  },
+  {
+    "id": 20,
+    "category": "RESUSCITATION",
+    "question": "Što znači kratica KPR?",
+    "choices": [
+      "Kontrola prometa na raskrižju",
+      "Kardiopulmonalna reanimacija, odnosno oživljavanje.",
+      "Kompresivni povez rane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kardiopulmonalna reanimacija, odnosno oživljavanje."
+  },
+  {
+    "id": 21,
+    "category": "RESUSCITATION",
+    "question": "Gdje se izvode pritisci prsnog koša odrasle osobe?",
+    "choices": [
+      "Na lijevom ramenu",
+      "Na trbuhu",
+      "Na sredini prsnog koša, na donjoj polovici prsne kosti."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Na sredini prsnog koša, na donjoj polovici prsne kosti."
+  },
+  {
+    "id": 22,
+    "category": "RESUSCITATION",
+    "question": "Koja je preporučena brzina pritisaka kod odraslih?",
+    "choices": [
+      "40 do 60 u minuti",
+      "150 do 180 u minuti",
+      "100 do 120 pritisaka u minuti."
+    ],
+    "correctAnswer": 2,
+    "explanation": "100 do 120 pritisaka u minuti."
+  },
+  {
+    "id": 23,
+    "category": "RESUSCITATION",
+    "question": "Kolika je dubina pritisaka kod odraslih?",
+    "choices": [
+      "8 do 10 centimetara",
+      "Približno 5 do 6 centimetara.",
+      "1 do 2 centimetra"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Približno 5 do 6 centimetara."
+  },
+  {
+    "id": 24,
+    "category": "RESUSCITATION",
+    "question": "Koji je omjer pritisaka i upuha kod odraslih?",
+    "choices": [
+      "30 pritisaka i 2 upuha za pomagača osposobljenog i spremnog davati upuhe.",
+      "15 pritisaka i 5 upuha",
+      "5 pritisaka i 30 upuha"
+    ],
+    "correctAnswer": 0,
+    "explanation": "30 pritisaka i 2 upuha za pomagača osposobljenog i spremnog davati upuhe."
+  },
+  {
+    "id": 25,
+    "category": "RESUSCITATION",
+    "question": "Što ako pomagač ne može davati upuhe?",
+    "choices": [
+      "Čekati bez pritisaka",
+      "Neka izvodi neprekidne pritiske prsnog koša prema uputama dispečera.",
+      "Prekinuti svu pomoć"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Neka izvodi neprekidne pritiske prsnog koša prema uputama dispečera."
+  },
+  {
+    "id": 26,
+    "category": "RESUSCITATION",
+    "question": "Što je AED?",
+    "choices": [
+      "Uređaj za mjerenje temperature",
+      "Automatski vanjski defibrilator koji analizira srčani ritam i prema potrebi daje upute za električni šok.",
+      "Uređaj za imobilizaciju uda"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Automatski vanjski defibrilator koji analizira srčani ritam i prema potrebi daje upute za električni šok."
+  },
+  {
+    "id": 27,
+    "category": "RESUSCITATION",
+    "question": "Smije li se dodirivati osobu dok AED daje električni šok?",
+    "choices": [
+      "Ne. Svi se moraju odmaknuti prema uputama uređaja.",
+      "Da, tijekom svakog šoka",
+      "Da, ako nosimo rukavice"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ne. Svi se moraju odmaknuti prema uputama uređaja."
+  },
+  {
+    "id": 28,
+    "category": "BLEEDING",
+    "question": "Kako započeti zbrinjavanje jakog vanjskog krvarenja?",
+    "choices": [
+      "Čekati da samo prestane",
+      "Isprati ranu i zanemariti krvarenje",
+      "Pozovi pomoć i snažno pritisni mjesto krvarenja čistim materijalom ili odgovarajućim zavojem."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pozovi pomoć i snažno pritisni mjesto krvarenja čistim materijalom ili odgovarajućim zavojem."
+  },
+  {
+    "id": 29,
+    "category": "BLEEDING",
+    "question": "Što je kompresivni zavoj?",
+    "choices": [
+      "Zavoj koji služi samo zagrijavanju",
+      "Zavoj koji održava pritisak na mjesto krvarenja nakon što je ono stavljeno pod kontrolu.",
+      "Zavoj bez ikakvog pritiska"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Zavoj koji održava pritisak na mjesto krvarenja nakon što je ono stavljeno pod kontrolu."
+  },
+  {
+    "id": 30,
+    "category": "BLEEDING",
+    "question": "Kada se koristi podvez za zaustavljanje krvarenja?",
+    "choices": [
+      "Kod životno ugrožavajućeg krvarenja iz uda koje se ne može zaustaviti izravnim pritiskom. Primijeni ga prema osposobljenosti i uputama dispečera.",
+      "Kod svake male ogrebotine",
+      "Kod običnog krvarenja iz nosa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kod životno ugrožavajućeg krvarenja iz uda koje se ne može zaustaviti izravnim pritiskom. Primijeni ga prema osposobljenosti i uputama dispečera."
+  },
+  {
+    "id": 31,
+    "category": "BLEEDING",
+    "question": "Smije li laik popuštati postavljeni podvez?",
+    "choices": [
+      "Da, čim osoba osjeti bol",
+      "Da, svakih pet minuta",
+      "Ne. Zabilježi vrijeme postavljanja i prepusti uklanjanje zdravstvenim djelatnicima."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Zabilježi vrijeme postavljanja i prepusti uklanjanje zdravstvenim djelatnicima."
+  },
+  {
+    "id": 32,
+    "category": "BLEEDING",
+    "question": "Kako posumnjati na unutarnje krvarenje?",
+    "choices": [
+      "Samo prema boji odjeće",
+      "Unutarnje krvarenje uvijek je vidljivo",
+      "Nakon ozljede mogu se pojaviti slabost, bljedilo, hladan znoj, bol ili poremećaj svijesti. Pozovi hitnu pomoć."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nakon ozljede mogu se pojaviti slabost, bljedilo, hladan znoj, bol ili poremećaj svijesti. Pozovi hitnu pomoć."
+  },
+  {
+    "id": 33,
+    "category": "BLEEDING",
+    "question": "Kako postupiti kod običnog krvarenja iz nosa?",
+    "choices": [
+      "Zabaciti glavu unatrag",
+      "Osoba neka sjedne, nagne se naprijed i pritisne mekani dio nosa 10 do 15 minuta. Ako je krvarenje jako ili ne prestaje, potraži medicinsku pomoć.",
+      "Leći ravno i gutati krv"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Osoba neka sjedne, nagne se naprijed i pritisne mekani dio nosa 10 do 15 minuta. Ako je krvarenje jako ili ne prestaje, potraži medicinsku pomoć."
+  },
+  {
+    "id": 34,
+    "category": "SHOCK",
+    "question": "Što je cirkulacijski šok?",
+    "choices": [
+      "Životno ugrožavajuće stanje u kojem tkiva ne dobivaju dovoljnu opskrbu krvlju i kisikom.",
+      "Obična emocionalna uznemirenost",
+      "Površinska ozljeda kože"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Životno ugrožavajuće stanje u kojem tkiva ne dobivaju dovoljnu opskrbu krvlju i kisikom."
+  },
+  {
+    "id": 35,
+    "category": "SHOCK",
+    "question": "Koji znakovi mogu upućivati na šok?",
+    "choices": [
+      "Blijeda i hladna koža, znojenje, slabost, ubrzano disanje ili promjene svijesti.",
+      "Isključivo svrbež prsta",
+      "Uvijek potpuno normalno stanje"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Blijeda i hladna koža, znojenje, slabost, ubrzano disanje ili promjene svijesti."
+  },
+  {
+    "id": 36,
+    "category": "SHOCK",
+    "question": "Kako pomoći ozlijeđenoj osobi sa sumnjom na šok?",
+    "choices": [
+      "Potaknuti osobu na trčanje",
+      "Pozovi 112, zbrini jako krvarenje, zaštiti osobu od hladnoće, izbjegavaj nepotrebno pomicanje i prati disanje.",
+      "Dati alkohol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pozovi 112, zbrini jako krvarenje, zaštiti osobu od hladnoće, izbjegavaj nepotrebno pomicanje i prati disanje."
+  },
+  {
+    "id": 37,
+    "category": "WOUNDS",
+    "question": "Što je rana?",
+    "choices": [
+      "Isključivo prijelom kosti",
+      "Oštećenje kože ili drugih tkiva koje može nastati mehaničkim, toplinskim ili drugim djelovanjem.",
+      "Samo promjena boje odjeće"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Oštećenje kože ili drugih tkiva koje može nastati mehaničkim, toplinskim ili drugim djelovanjem."
+  },
+  {
+    "id": 38,
+    "category": "WOUNDS",
+    "question": "Zašto se koristi sterilna gaza?",
+    "choices": [
+      "Za zaštitu rane od dodatnog onečišćenja i upijanje krvi ili iscjetka.",
+      "Za mjerenje pulsa",
+      "Za zagrijavanje motora"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Za zaštitu rane od dodatnog onečišćenja i upijanje krvi ili iscjetka."
+  },
+  {
+    "id": 39,
+    "category": "WOUNDS",
+    "question": "Smije li se izvaditi duboko zabodeni predmet iz rane?",
+    "choices": [
+      "Da, ako predmet izgleda čist",
+      "Da, odmah",
+      "Ne. Predmet stabiliziraj bez pritiskanja na njega i potraži hitnu pomoć."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Predmet stabiliziraj bez pritiskanja na njega i potraži hitnu pomoć."
+  },
+  {
+    "id": 40,
+    "category": "WOUNDS",
+    "question": "Kako postupiti kod otvorene prodorne rane prsnog koša?",
+    "choices": [
+      "Odložiti poziv do sutra",
+      "Pozovi 112. Ne zatvaraj ranu nepropusnim improviziranim pokrovom; slijedi upute dispečera.",
+      "Čvrsto zatvoriti improviziranom nepropusnom folijom"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pozovi 112. Ne zatvaraj ranu nepropusnim improviziranim pokrovom; slijedi upute dispečera."
+  },
+  {
+    "id": 41,
+    "category": "FRACTURES",
+    "question": "Koji znakovi mogu upućivati na prijelom?",
+    "choices": [
+      "Bol, oteklina, deformacija i otežano korištenje ozlijeđenog uda.",
+      "Isključivo kihanje",
+      "Samo glad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bol, oteklina, deformacija i otežano korištenje ozlijeđenog uda."
+  },
+  {
+    "id": 42,
+    "category": "FRACTURES",
+    "question": "Što je imobilizacija?",
+    "choices": [
+      "Namjerno povećavanje pokreta uda",
+      "Ograničavanje pokreta ozlijeđenog dijela tijela radi smanjenja boli i rizika dodatne ozljede.",
+      "Mjerenje tjelesne temperature"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ograničavanje pokreta ozlijeđenog dijela tijela radi smanjenja boli i rizika dodatne ozljede."
+  },
+  {
+    "id": 43,
+    "category": "FRACTURES",
+    "question": "Smije li se pokušati namjestiti slomljena kost?",
+    "choices": [
+      "Da, bez obzira na ozljedu",
+      "Da, snažnim povlačenjem",
+      "Ne. Podupri ozlijeđeni dio u zatečenom položaju i potraži stručnu pomoć."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Podupri ozlijeđeni dio u zatečenom položaju i potraži stručnu pomoć."
+  },
+  {
+    "id": 44,
+    "category": "FRACTURES",
+    "question": "Kako prepoznati moguću ozljedu kralježnice?",
+    "choices": [
+      "Samo prema boji vozila",
+      "Posumnjaj nakon snažnog sudara, pada ili ozljede glave i vrata, osobito uz bol, trnce, slabost ili poremećaj svijesti.",
+      "Samo prema dobi osobe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Posumnjaj nakon snažnog sudara, pada ili ozljede glave i vrata, osobito uz bol, trnce, slabost ili poremećaj svijesti."
+  },
+  {
+    "id": 45,
+    "category": "FRACTURES",
+    "question": "Kako postupiti kod sumnje na ozljedu kralježnice?",
+    "choices": [
+      "Pozovi 112, izbjegavaj nepotrebne pokrete glave i vrata. Održavanje dišnog puta i spašavanje života imaju prednost.",
+      "Potaknuti osobu da ustane",
+      "Okretati vrat radi provjere"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pozovi 112, izbjegavaj nepotrebne pokrete glave i vrata. Održavanje dišnog puta i spašavanje života imaju prednost."
+  },
+  {
+    "id": 46,
+    "category": "BURNS",
+    "question": "Kako hladiti toplinsku opeklinu?",
+    "choices": [
+      "Vrućom vodom",
+      "Izravnim ledom",
+      "Hladi opečeno područje hladnom do mlakom tekućom vodom oko 20 minuta, uz zaštitu ostatka tijela od pothlađivanja."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hladi opečeno područje hladnom do mlakom tekućom vodom oko 20 minuta, uz zaštitu ostatka tijela od pothlađivanja."
+  },
+  {
+    "id": 47,
+    "category": "BURNS",
+    "question": "Smije li se led staviti izravno na opeklinu?",
+    "choices": [
+      "Da, ako je opeklina mala",
+      "Ne. Led može dodatno oštetiti tkivo.",
+      "Da, bez ograničenja"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ne. Led može dodatno oštetiti tkivo."
+  },
+  {
+    "id": 48,
+    "category": "BURNS",
+    "question": "Smiju li se bušiti mjehuri nastali opeklinom?",
+    "choices": [
+      "Ne. Time se povećava rizik infekcije i dodatnog oštećenja.",
+      "Da, uvijek",
+      "Da, radi bržeg sušenja"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ne. Time se povećava rizik infekcije i dodatnog oštećenja."
+  },
+  {
+    "id": 49,
+    "category": "BURNS",
+    "question": "Smije li se odlijepiti odjeća prilijepljena uz opeklinu?",
+    "choices": [
+      "Da, uz pomoć škara neposredno uz kožu",
+      "Da, snažnim povlačenjem",
+      "Ne. Ukloni samo odjeću i nakit koji nisu prilijepljeni, ako je to sigurno."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Ukloni samo odjeću i nakit koji nisu prilijepljeni, ako je to sigurno."
+  },
+  {
+    "id": 50,
+    "category": "CHOKING",
+    "question": "Što učiniti ako se odrasla osoba zagrcnula, ali učinkovito kašlje?",
+    "choices": [
+      "Potakni je da nastavi kašljati i prati pogoršava li se stanje.",
+      "Dati hranu",
+      "Odmah prekinuti kašalj"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Potakni je da nastavi kašljati i prati pogoršava li se stanje."
+  },
+  {
+    "id": 51,
+    "category": "CHOKING",
+    "question": "Kako prepoznati teško gušenje stranim tijelom?",
+    "choices": [
+      "Osoba normalno govori i diše",
+      "Osoba samo osjeća žeđ",
+      "Osoba ne može učinkovito kašljati, govoriti ili disati."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Osoba ne može učinkovito kašljati, govoriti ili disati."
+  },
+  {
+    "id": 52,
+    "category": "CHOKING",
+    "question": "Smije li se naslijepo prstima tražiti predmet u ustima?",
+    "choices": [
+      "Da, ako se predmet ne vidi",
+      "Ne. Predmet se može gurnuti dublje u dišni put.",
+      "Da, uvijek"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ne. Predmet se može gurnuti dublje u dišni put."
+  },
+  {
+    "id": 53,
+    "category": "POISONING",
+    "question": "Kako postupiti kod sumnje na otrovanje ispušnim plinovima?",
+    "choices": [
+      "Ući bez provjere opasnosti",
+      "Ne ulazi u opasan prostor. Pozovi 112 i omogući izlazak na svježi zrak samo ako je to sigurno.",
+      "Zapaliti svijeću u prostoru"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ne ulazi u opasan prostor. Pozovi 112 i omogući izlazak na svježi zrak samo ako je to sigurno."
+  },
+  {
+    "id": 54,
+    "category": "POISONING",
+    "question": "Treba li izazvati povraćanje nakon gutanja antifriza?",
+    "choices": [
+      "Da, nakon obroka",
+      "Da, odmah",
+      "Ne. Odmah zatraži stručnu pomoć i slijedi dobivene upute."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ne. Odmah zatraži stručnu pomoć i slijedi dobivene upute."
+  },
+  {
+    "id": 55,
+    "category": "POISONING",
+    "question": "Zašto je važno sačuvati ambalažu otrovne tvari?",
+    "choices": [
+      "Radi ukrašavanja kutije",
+      "Radi procjene cijene proizvoda",
+      "Podaci o tvari pomažu zdravstvenim djelatnicima odabrati odgovarajuće liječenje."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Podaci o tvari pomažu zdravstvenim djelatnicima odabrati odgovarajuće liječenje."
+  },
+  {
+    "id": 56,
+    "category": "TRANSPORT",
+    "question": "Koje je vozilo najprikladnije za prijevoz teško ozlijeđene osobe?",
+    "choices": [
+      "Motocikl",
+      "Vozilo hitne medicinske službe s odgovarajućom opremom i stručnim osobljem.",
+      "Običan bicikl"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vozilo hitne medicinske službe s odgovarajućom opremom i stručnim osobljem."
+  },
+  {
+    "id": 57,
+    "category": "TRANSPORT",
+    "question": "Zašto se teško ozlijeđenu osobu ne prevozi rutinski osobnim automobilom?",
+    "choices": [
+      "Jer je svaka vožnja zakonom zabranjena",
+      "Jer osobni automobil nema radio",
+      "Može doći do pogoršanja ozljeda, a tijekom prijevoza nije dostupna odgovarajuća medicinska skrb."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Može doći do pogoršanja ozljeda, a tijekom prijevoza nije dostupna odgovarajuća medicinska skrb."
+  },
+  {
+    "id": 58,
+    "category": "EQUIPMENT",
+    "question": "Čemu služe jednokratne zaštitne rukavice?",
+    "choices": [
+      "Za mjerenje tlaka",
+      "Smanjuju izravan kontakt s krvlju i drugim tjelesnim tekućinama.",
+      "Za zamjenu sigurnosnog pojasa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Smanjuju izravan kontakt s krvlju i drugim tjelesnim tekućinama."
+  },
+  {
+    "id": 59,
+    "category": "EQUIPMENT",
+    "question": "Čemu služi trokutna marama?",
+    "choices": [
+      "Za mjerenje temperature",
+      "Za dezinfekciju rane",
+      "Može poslužiti za podupiranje ozlijeđenog uda ili učvršćivanje obloge."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Može poslužiti za podupiranje ozlijeđenog uda ili učvršćivanje obloge."
+  },
+  {
+    "id": 60,
+    "category": "EQUIPMENT",
+    "question": "Čemu služi termoizolacijska folija?",
+    "choices": [
+      "Pomaže smanjiti gubitak topline ozlijeđene osobe.",
+      "Za mjerenje pulsa",
+      "Za povećavanje gubitka topline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pomaže smanjiti gubitak topline ozlijeđene osobe."
+  },
+  {
+    "id": 61,
+    "category": "EQUIPMENT",
+    "question": "Zašto treba provjeravati kutiju prve pomoći?",
+    "choices": [
+      "Jer sadržaj nikada ne zastarijeva",
+      "Kako bi potrebni materijali bili dostupni, neoštećeni i unutar roka uporabe.",
+      "Samo radi boje kutije"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kako bi potrebni materijali bili dostupni, neoštećeni i unutar roka uporabe."
+  },
+  {
+    "id": 62,
+    "category": "BASICS",
+    "question": "Dispečer traži dodatne podatke. Što učiniti?",
+    "choices": [
+      "Prekinuti poziv",
+      "Odgovoriti na njegova pitanja",
+      "Promijeniti temu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dispečeru su informacije potrebne za organizaciju pomoći."
+  },
+  {
+    "id": 63,
+    "category": "TRAFFIC_ACCIDENT",
+    "question": "Na mjestu sudara vidiš požar i ne možeš sigurno prići. Što učiniti?",
+    "choices": [
+      "Ostati na sigurnom i pozvati 112",
+      "Čekati u opasnoj zoni",
+      "Ući u plamen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vlastita sigurnost ima prednost."
+  },
+  {
+    "id": 64,
+    "category": "RESUSCITATION",
+    "question": "Što označava omjer 30:2 kod KPR-a odraslih?",
+    "choices": [
+      "Trideset sekundi odmora",
+      "Trideset pritisaka i dva upuha",
+      "Trideset upuha i dva pritiska"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Omjer vrijedi za pomagača osposobljenog i spremnog davati upuhe."
+  },
+  {
+    "id": 65,
+    "category": "EQUIPMENT",
+    "question": "Koji materijal pomaže zaštititi pomagača od kontakta s krvlju?",
+    "choices": [
+      "Jednokratne rukavice",
+      "Termoizolacijska folija",
+      "Sigurnosni trokut"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rukavice smanjuju izravan kontakt s tjelesnim tekućinama."
+  },
+  {
+    "id": 66,
+    "category": "BURNS",
+    "question": "Osoba ima mjehur nakon opekline. Što izbjegavati?",
+    "choices": [
+      "Traženje stručnog savjeta",
+      "Zaštitu od dodatne ozljede",
+      "Bušenje mjehura"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bušenje povećava rizik infekcije."
+  },
+  {
+    "id": 67,
+    "category": "UNCONSCIOUSNESS",
+    "question": "Osoba ne reagira i samo povremeno hvata zrak. Je li to normalno disanje?",
+    "choices": [
+      "Da, uvijek",
+      "Da, ako nema vidljive rane",
+      "Ne"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Takvo disanje može biti znak srčanog zastoja."
+  },
+  {
+    "id": 68,
+    "category": "BLEEDING",
+    "question": "Koji podatak treba zabilježiti nakon postavljanja podveza?",
+    "choices": [
+      "Vrijeme postavljanja",
+      "Boju automobila",
+      "Marku telefona"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vrijeme postavljanja važno je zdravstvenim djelatnicima."
+  },
+  {
+    "id": 69,
+    "category": "POISONING",
+    "question": "Koji predmet može pomoći pri utvrđivanju progutane otrovne tvari?",
+    "choices": [
+      "Prometni trokut",
+      "Originalna ambalaža",
+      "Prazna gaza"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ambalaža može sadržavati podatke o sastavu tvari."
+  },
+  {
+    "id": 70,
+    "category": "FRACTURES",
+    "question": "Ozlijeđeni ud je deformiran. Što izbjegavati?",
+    "choices": [
+      "Podupiranje uda u zatečenom položaju",
+      "Traženje stručne pomoći",
+      "Nasilno namještanje uda"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nasilno namještanje može pogoršati ozljedu."
+  },
+  {
+    "id": 71,
+    "category": "SHOCK",
+    "question": "Zašto ozlijeđenu osobu sa sumnjom na šok zaštititi od hladnoće?",
+    "choices": [
+      "Radi povećanja krvarenja",
+      "Radi smanjenja gubitka topline",
+      "Radi izazivanja znojenja"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Zaštita od hladnoće dio je zbrinjavanja osobe sa sumnjom na šok."
+  }
+]

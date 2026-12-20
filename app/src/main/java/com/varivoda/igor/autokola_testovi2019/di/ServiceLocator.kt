@@ -8,6 +8,10 @@ import com.varivoda.igor.autokola_testovi2019.data.pref.Preferences
 import com.varivoda.igor.autokola_testovi2019.data.pref.PreferencesImpl
 import com.varivoda.igor.autokola_testovi2019.data.repo.MainRepository
 import com.varivoda.igor.autokola_testovi2019.data.repo.MainRepositoryInterface
+import com.varivoda.igor.autokola_testovi2019.data.repo.StatisticsRepository
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 
 object ServiceLocator {
 
@@ -23,6 +27,37 @@ object ServiceLocator {
     @Volatile
     var mainRepository: MainRepositoryInterface? = null
         @VisibleForTesting set
+
+    @Volatile
+    private var statisticsRepository: StatisticsRepository? = null
+
+    val applicationScope = CoroutineScope(
+        SupervisorJob() + Dispatchers.IO
+    )
+
+    fun provideStatisticsRepository(
+        context: Context
+    ): StatisticsRepository {
+        synchronized(this) {
+            return statisticsRepository
+                ?: createStatisticsRepository(context)
+        }
+    }
+
+    private fun createStatisticsRepository(
+        context: Context
+    ): StatisticsRepository {
+
+        val db = getDatabase(context)
+
+        val newRepo = StatisticsRepository(
+            db.statisticsDao
+        )
+
+        statisticsRepository = newRepo
+
+        return newRepo
+    }
 
     fun provideMainRepository(context: Context): MainRepositoryInterface{
         synchronized(this){
@@ -71,6 +106,7 @@ object ServiceLocator {
             }
             appDatabase = null
             mainRepository = null
+            statisticsRepository = null
         }
     }
 

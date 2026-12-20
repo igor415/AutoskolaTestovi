@@ -18,7 +18,7 @@
     <color name="redColorButton">#C94841</color>
     <color name="red">#D63A3A</color>
     <color name="gray">#9eadba</color>
-    <color name="bottomBarUnselectedColor">#F6F9AA</color>
+    <color name="bottomBarUnselectedColor">#FFFDE047</color>
     <color name="mainBackgroundColor">#E6E9EC</color>
     <color name="functionalityLockedBackground">#E5E5E5</color>
     <color name="facebookButtonColor">#0ca1f7</color>

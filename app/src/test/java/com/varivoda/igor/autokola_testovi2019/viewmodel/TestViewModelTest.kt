@@ -28,7 +28,6 @@ class TestViewModelTest {
 
     @Test
     fun testRightAnswerShowingLiveData(){
-        testViewModel.setRightAnswerShowing(true)
         assertEquals(testViewModel.rightAnswerShowing.getOrAwaitValue(),true)
     }
 

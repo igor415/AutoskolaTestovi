@@ -8,7 +8,7 @@ class FakeMainRepository: MainRepositoryInterface {
 
     var tests = mutableListOf(TestEntity(1))
 
-    override suspend fun getAllTests(): List<TestEntity> {
+    override suspend fun getAllTests(): MutableList<TestEntity> {
         return tests
     }
 

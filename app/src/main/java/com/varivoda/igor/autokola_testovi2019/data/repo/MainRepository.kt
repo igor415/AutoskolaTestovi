@@ -20,4 +20,22 @@ class MainRepository(private val testDao: TestDao,
     override suspend fun getQuestionListForTestId(testId: Int): List<QuestionEntity> {
         return questionDao.getAllQuestionsForTestId(testId)
     }
+
+    override suspend fun getDailyQuestion(
+        offset: Int
+    ): QuestionEntity? {
+        return questionDao.getDailyQuestion(offset)
+    }
+
+    override suspend fun getQuestionsCount(): Int {
+        return questionDao.getQuestionsCount()
+    }
+
+    override suspend fun getTestsCount(): Int {
+        return questionDao.getTestsCount()
+    }
+
+    override suspend fun getCrossroadQuestions(): List<QuestionEntity> {
+        return questionDao.getCrossroadQuestions()
+    }
 }

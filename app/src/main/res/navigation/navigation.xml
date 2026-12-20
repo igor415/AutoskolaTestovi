@@ -7,13 +7,25 @@
 
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.varivoda.igor.autokola_testovi2019.ui.home.HomeFragment"
-        android:label="fragment_home"
-        tools:layout="@layout/fragment_home" >
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.home.HomeFragment" />
+    <fragment
+        android:id="@+id/testsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.test.list.TestsFragment"
+        tools:layout="@layout/fragment_tests">
         <action
-            android:id="@+id/action_homeFragment_to_testFragment"
+            android:id="@+id/action_testsFragment_to_testFragment"
             app:destination="@id/testFragment" />
     </fragment>
+    <fragment
+        android:id="@+id/signsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.traffic_signs.TrafficSignsFragment" />
+
+    <fragment
+        android:id="@+id/mistakesFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.mistake.MistakesFragment" />
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.statistics.StatisticsFragment" />
     <fragment
         android:id="@+id/adviceFragment"
         android:name="com.varivoda.igor.autokola_testovi2019.ui.advice.AdviceFragment"
@@ -41,6 +53,119 @@
         <action
             android:id="@+id/action_splashFragment_to_homeFragment"
             app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true"
             app:destination="@id/homeFragment" />
     </fragment>
+    <fragment
+        android:id="@+id/mistakesPracticeFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.mistake.practise.MistakesPracticeFragment"
+        android:label="MistakesPracticeFragment" />
+
+    <fragment
+        android:id="@+id/trafficSignCategoryFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.traffic_signs.TrafficSignCategoryFragment"
+        android:label="Prometni znakovi">
+
+        <argument
+            android:name="categoryPrefix"
+            app:argType="string" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/trafficSignDetailsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.traffic_signs.TrafficSignDetailsFragment"
+        android:label="Detalji znaka">
+
+        <argument
+            android:name="signCode"
+            app:argType="string" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/trafficSignsFavoritesFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.traffic_signs.favorites.TrafficSignsFavoritesFragment"
+        android:label="Omiljeni znakovi" />
+
+    <fragment
+        android:id="@+id/trafficSignsQuizFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.traffic_signs.quiz.TrafficSignsQuizFragment"
+        android:label="Kviz prometnih znakova" />
+    <fragment
+        android:id="@+id/dailyQuestionFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.daily.DailyQuestionFragment"
+        android:label="DailyQuestionFragment" />
+
+    <fragment
+        android:id="@+id/crossroadsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.crossroads.CrossroadsFragment"
+        android:label="Raskrižja" />
+
+    <fragment
+        android:id="@+id/crossroadsListFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.crossroads.CrossroadsListFragment"
+        android:label="Sva raskrižja" />
+
+    <fragment
+        android:id="@+id/crossroadsPracticeFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.crossroads.CrossroadsPracticeFragment"
+        android:label="Vježbanje raskrižja">
+
+        <argument
+            android:name="practiceMode"
+            app:argType="string"
+            android:defaultValue="ALL" />
+
+        <argument
+            android:name="questionId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/crossroadsRulesFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.crossroads.rules.CrossroadsRulesFragment"
+        android:label="Pravila prednosti prolaska" />
+
+    <fragment
+        android:id="@+id/firstAidFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.FirstAidFragment"
+        android:label="Prva pomoć" />
+
+    <fragment
+        android:id="@+id/firstAidQuestionsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.FirstAidQuestionsFragment"
+        android:label="Ispitna pitanja prve pomoći" />
+
+    <fragment
+        android:id="@+id/firstAidProceduresFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.FirstAidProceduresFragment"
+        android:label="Praktični postupci" />
+
+    <fragment
+        android:id="@+id/firstAidProcedureDetailsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.FirstAidProcedureDetailsFragment"
+        android:label="Praktični postupak">
+
+        <argument
+            android:name="procedureId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/firstAidQuizFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.quiz.FirstAidQuizFragment"
+        android:label="Kviz znanja" />
+
+    <fragment
+        android:id="@+id/firstAidTipsFragment"
+        android:name="com.varivoda.igor.autokola_testovi2019.ui.firstaid.FirstAidTipsFragment"
+        android:label="Savjeti za polaganje" />
+
+
 </navigation>

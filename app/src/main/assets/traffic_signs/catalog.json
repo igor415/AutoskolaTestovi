@@ -1,0 +1,1826 @@
+[
+  {
+    "code": "A01",
+    "image": "18791.png",
+    "meaning": "Označava blizinu dijela ceste ili mjesta na cesti na kojem sudionicima u prometu prijeti opasnost za koju ovim Pravilnikom nije predviđen poseban znak »opasnosti«.",
+    "title": "Opasnost"
+  },
+  {
+    "code": "A02",
+    "image": "18804.png",
+    "meaning": "Označava blizinu raskrižja cesta, od kojih ni jedna cesta nije cesta s prednošću prolaska.",
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Raskrižje cesta jednake važnosti"
+  },
+  {
+    "code": "A03",
+    "image": "18814.png",
+    "meaning": "Označava blizinu raskrižja s uređenim kružnim prometom.",
+    "title": "Kružni tok"
+  },
+  {
+    "code": "A04",
+    "image": "18821.png",
+    "meaning": "Označavaju blizinu raskrižja na kojem se cesta s prednošću prolaska križa, odnosno spaja sa sporednom cestom pod određenim kutom.",
+    "variants": [
+      "A04-1.png",
+      "A04-2.png",
+      "A04-3.png",
+      "A04-4.png"
+    ],
+    "placement": "Znakovi se smiju postavljati samo ako je na sporednoj cesti, koja se križa s cestom s prednošću prolaska, ispred raskrižja postavljen znak »raskrižje s cestom s prednošću prolaska« (B01) ili znak »obavezno zaustavljanje« (B02). Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Raskrižje sa sporednom cestom"
+  },
+  {
+    "code": "A05",
+    "image": "18826.png",
+    "meaning": "Označavaju približavanje zavoju ili zavojima koji su opasni po svojim osobinama ili zbog nedostatka horizontalne preglednosti.",
+    "variants": [
+      "A05-1.png",
+      "A05-2.png",
+      "A05-3.png"
+    ],
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Opasni zavoji"
+  },
+  {
+    "code": "A06",
+    "image": "18833.png",
+    "meaning": "Označava približavanje opasnoj nizbrdici ako razlika u visini predstavlja neku opasnost koja proizlazi iz tih uvjeta.",
+    "title": "Opasna nizbrdica"
+  },
+  {
+    "code": "A07",
+    "image": "18925.png",
+    "meaning": "Označava približavanje opasnoj uzbrdici ako razlika u visini predstavlja neku opasnost koja proizlazi iz tih uvjeta.",
+    "title": "Opasna uzbrdica"
+  },
+  {
+    "code": "A08",
+    "image": "18937.png",
+    "meaning": "Označavaju približavanje sužavanju kolnika koje može biti opasno.",
+    "variants": [
+      "A08-1.png",
+      "A08-2.png"
+    ],
+    "title": "Suženje kolnika"
+  },
+  {
+    "code": "A09",
+    "image": "18948.png",
+    "meaning": "Označavaju blizinu dijela ceste na kojem je kolnik neravan zbog izbočine na cesti (A09) ili ulegnuća kolnika (A09-1) ili uzastopnih izbočina i ulegnuća na kolniku (A09-2) ili kolotraga (A09-3).",
+    "variants": [
+      "A09-1.png",
+      "A09-2.png",
+      "A09-3.png"
+    ],
+    "title": "Neravan kolnik"
+  },
+  {
+    "code": "A10",
+    "image": "18954.png",
+    "meaning": "Označava blizinu dijela ceste na kojem kolnik u određenim atmosferskim uvjetima ili sličnim okolnostima ima sklisku površinu.",
+    "title": "Sklizak kolnik"
+  },
+  {
+    "code": "A11",
+    "image": "18959.png",
+    "meaning": "Označava blizinu dijela ceste na kojem postoji opasnost od neočekivane pojave poledice.",
+    "placement": "Znak se postavlja i uklanja u skladu s programom zimske službe.",
+    "title": "Poledica"
+  },
+  {
+    "code": "A12",
+    "image": "18966.png",
+    "meaning": "Označava blizinu dijela ceste na kojem se nalazi ne uvaljani tučenac ili koji je posut sitnim kamenjem na tvrdoj podlozi te u tim slučajevima za druge sudionike u prometu postoji povećana opasnost od prštanja kamenja.",
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Kamenje na kolniku"
+  },
+  {
+    "code": "A13",
+    "image": "19278.png",
+    "meaning": "Označavaju blizinu dijela ceste na kojoj postoji opasnost od kamenja što pada ili od kamenja što se nalazi na cesti.",
+    "variants": [
+      "A13-1.png"
+    ],
+    "title": "Odron kamenja"
+  },
+  {
+    "code": "A14",
+    "image": "19653.png",
+    "meaning": "Označavaju blizinu raskrižja ili obilježenoga pješačkog prijelaza na kojem je promet upravljan uređajima za davanje znakova prometnim svjetlima.",
+    "variants": [
+      "A14-1.png"
+    ],
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja. Kada se znak postavlja za označavanje radova na cesti, izvodi se najmanje s koeficijentom retrorefleksije razreda RA2.",
+    "title": "Semafor"
+  },
+  {
+    "code": "A15",
+    "image": "19682.png",
+    "meaning": "Označava blizinu mjesta na kojem se izvode radovi na cesti.",
+    "placement": "Znak se postavlja neposredno ispred mjesta na kojem se izvode radovi. Tijekom noći i u uvjetima smanjene vidljivosti znaku se mora dodati »žuto trepćuće svjetlo za obilježavanje radova na cesti i zapreka« (G17).",
+    "title": "Radovi na cesti"
+  },
+  {
+    "code": "A16",
+    "image": "19688.png",
+    "meaning": "Označava mjesto na cesti od kojeg se promet odvija u oba smjera.",
+    "placement": "Znak se postavlja na mjestu na kojem počinje promet u oba smjera, a prema potrebi, može se postaviti se i na dijelu ceste na kojem se odvija promet u oba smjera.",
+    "title": "Dvosmjerni promet"
+  },
+  {
+    "code": "A17",
+    "image": "19721.png",
+    "meaning": "Označava blizinu dijela ceste na kojoj se dogodila prometna nesreća.",
+    "placement": "Znak postavljaju i uklanjaju djelatnici policije ili upravitelj, odnosno održavatelj ceste.",
+    "title": "Prometna nesreća"
+  },
+  {
+    "code": "A18",
+    "image": "19747.png",
+    "meaning": "Označava blizinu dijela ceste na kojem u određenim prometnim uvjetima ili drugim okolnostima postoji opasnost od kolone zaustavljenih vozila.",
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Kolona vozila"
+  },
+  {
+    "code": "A19",
+    "image": "19752.png",
+    "meaning": "Označava blizinu dijela ceste gdje je uz kolnik neutvrđena bankina.",
+    "placement": "Znaku se, u pravilu, dodaje dopunska ploča E02.",
+    "title": "Neutvrđena bankina"
+  },
+  {
+    "code": "A20",
+    "image": "19821.png",
+    "meaning": "Označava blizinu dijela ceste kojim se kreću pješaci.",
+    "title": "Pješaci"
+  },
+  {
+    "code": "A21",
+    "image": "19815.png",
+    "meaning": "Označava blizinu mjesta na kojem se nalazi obilježen pješački prijelaz.",
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Pješački prijelaz u blizini"
+  },
+  {
+    "code": "A22",
+    "image": "19835.png",
+    "meaning": "Označavaju blizinu mjesta na cesti kojim se djeca češće i u većem broju kreću (primjerice, ispred škole, vrtića, igrališta i sličnih mjesta).",
+    "variants": [
+      "A22-1.png",
+      "A22-2.png"
+    ],
+    "placement": "Znakovi A22-1 i A22-2 postavljaju se kada je škola, vrtić ili javno igralište uz cestu.",
+    "title": "Djeca na cesti"
+  },
+  {
+    "code": "A23",
+    "image": "19849.png",
+    "meaning": "Označava dio ceste preko kojeg zrakoplovi prelijeću u niskom letu pri slijetanju i polijetanju.",
+    "title": "Niski prelet zrakoplova"
+  },
+  {
+    "code": "A24",
+    "image": "19907.png",
+    "meaning": "Označava blizinu tunela ili galerije na cesti.",
+    "title": "Tunel ili galerija"
+  },
+  {
+    "code": "A25",
+    "image": "19917.png",
+    "meaning": "Označava blizinu dijela ceste na kojem često puše jak bočni vjetar.",
+    "title": "Bočni vjetar"
+  },
+  {
+    "code": "A26",
+    "image": "19957.png",
+    "meaning": "Označava područje u kojem postoji povećana opasnost nastanka požara.",
+    "title": "Opasnost od požara"
+  },
+  {
+    "code": "A27",
+    "image": "19962.png",
+    "meaning": "Označava blizinu dijela ceste kojom se biciklisti kreću ili blizinu mjesta na kojem biciklisti češće nailaze na cestu s bočne ceste ili biciklističke staze",
+    "placement": "Znak se, u pravilu, postavlja na cestama izvan naselja.",
+    "title": "Biciklisti"
+  },
+  {
+    "code": "A28",
+    "image": "19968.png",
+    "meaning": "Označava blizinu mjesta na kojem cesta prelazi preko pokretnog mosta.",
+    "title": "Pokretni most"
+  },
+  {
+    "code": "A29",
+    "image": "19973.png",
+    "meaning": "Označava blizinu mjesta na kojem cesta ili prometna površina završava na obali.",
+    "title": "Završetak ceste na obali"
+  },
+  {
+    "code": "A30",
+    "image": "20373.png",
+    "meaning": "Označava blizinu dijela ceste kojom se često kreću ili uključuju u promet traktori i ostali radni strojevi.",
+    "title": "Traktori i radni strojevi"
+  },
+  {
+    "code": "A31",
+    "image": "20381.png",
+    "meaning": "Označava blizinu mjesta na kojem cesta prelazi preko tramvajske pruge u razini.",
+    "title": "Tramvajska pruga"
+  },
+  {
+    "code": "A32",
+    "image": "20388.png",
+    "meaning": "Označava mjesto na kojem domaće životinje pod nadzorom prelaze preko ceste ili se kreću uzduž ceste.",
+    "placement": "Iznimno, znakom se mogu označiti i mjesta na kojem domaće životinje bez nadzora često prelaze preko ceste ili se kreću uzduž ceste.",
+    "title": "Domaće životinje"
+  },
+  {
+    "code": "A33",
+    "image": "20395.png",
+    "meaning": "Označava posebno opasna mjesta na kojima divljač često prelazi preko ceste.",
+    "title": "Divljač"
+  },
+  {
+    "code": "A34",
+    "image": "20400.png",
+    "meaning": "Označava blizinu prijelaza ceste preko željezničke pruge u razini koja je osigurana branicima ili polubranicima.",
+    "title": "Prijelaz pruge s branicima"
+  },
+  {
+    "code": "A35",
+    "image": "20407.png",
+    "meaning": "Označava blizinu prijelaza ceste preko željezničke pruge u razini koja nije osigurana branicima ili polubranicima.",
+    "title": "Prijelaz pruge bez branika"
+  },
+  {
+    "code": "A36",
+    "image": "20523.png",
+    "meaning": "Označavaju udaljenost do cestovno-željezničkog prijelaza u istoj razini.",
+    "variants": [
+      "A36-1.png",
+      "A36-2.png",
+      "A36-3.png",
+      "A36-4.png",
+      "A36-5.png",
+      "A36-6.png",
+      "A36-7.png",
+      "A36-8.png",
+      "A36-9.png"
+    ],
+    "placement": "Kod osiguranog prijelaza ceste preko željezničke pruge u istoj ravnini, s desne strane ceste, postavlja se znak A36, a kod nezaštićenog prijelaza znak A36-1. Znakovi A36, A36-1, A36-2, A36-3 i A36-4 postavljaju se s desne strane, a znakovi A36-5, A36-6, A36-7, A36-8 i A36-9 s lijeve strane kolnika. Ukoliko je okruženje takvo da onemogućuje postavljanje i pravovremeno uočavanje znakova A36-5, A36-6, A36-7, A36-8 i A36-9, isti se ne moraju postaviti. Znakovi se postavljaju tako da se znakovi A36, A36-1, A36-2, A36-5, A36-6 i A36-7 postavljaju na 240 m ispred mjesta križanja ceste i željezničke pruge u razini, znakovi A36-3 i A36-8 na 160 m, a znakovi A36-4 i A36-9 na 80 m ispred mjesta križanja ceste i željezničke pruge u razini tako da je niža strana kosih crta bliža kolniku. Znakovi A36-3, A36-4, A36-8 i A36-9 postavljaju se samostalno ili u kombinaciji sa znakovima opasnosti »prijelaz ceste preko željezničke pruge s branicima ili polubranicima« (A34) ili »prijelaz ceste preko željezničke pruge bez branika ili polubranika« (A35).",
+    "title": "Udaljenost do prijelaza pruge"
+  },
+  {
+    "code": "A37",
+    "image": "20577.png",
+    "meaning": "Označavaju mjesto na kojem cesta prelazi preko željezničke pruge u razini bez branika ili polubranika s jednim kolosijekom, odnosno znak A37-1 s dva ili više kolosijeka.",
+    "variants": [
+      "A37-1.png"
+    ],
+    "placement": "Znakovi se postavljaju samo na prijelazima ceste preko željezničke pruge u razini koji su potpuno nezaštićeni ili koji su zaštićeni samo uređajima za davanje svjetlosnih i zvučnih znakova, bez branika ili polubranika, i to na udaljenosti 5 m od najbliže željezničke tračnice, a ako okolnosti to zahtijevaju, i na manjoj, odnosno većoj udaljenosti, ali ne bliže od 3 m, odnosno ne dalje od 10 m od željezničke tračnice. Ako je prijelaz ceste preko željezničke pruge u razini zaštićen uređajem za davanje svjetlosnih signala, znak se postavlja na istom stupu iznad svjetlosnih signala. Znak »Andrijin križ« mora biti uočljiv s udaljenosti najmanje 50 metara. Kad uz cestu nema dostatno prostora za normalno postavljanje znaka, on se može postaviti tako da se zakrene za 90° udesno.",
+    "title": "Andrijin križ"
+  },
+  {
+    "code": "A38",
+    "image": "20612.png",
+    "meaning": "Označava opasnost od nailaska na vozilo koje se kreće u suprotnom smjeru na cesti s više prometnih traka u jednom smjeru",
+    "placement": "Znak se postavlja samo na autocestama i brzim cestama.",
+    "title": "Vozilo u suprotnom smjeru"
+  },
+  {
+    "code": "A39",
+    "image": "20617.png",
+    "meaning": "Označavaju blizinu prijelaza ceste preko željezničke pruge u razini koji nije osiguran branicima ili polubranicima (A39) ili je osiguran branicima ili polubranicima (A39-1), a nalazi se nalazi na sporednoj cesti.",
+    "variants": [
+      "A39-1.png"
+    ],
+    "placement": "Posebni uvjeti za postavljanje znaka",
+    "title": "Prijelaz pruge sa svjetlosnim znakovima"
+  },
+  {
+    "code": "B01",
+    "image": "20866.png",
+    "meaning": "Označava raskrižje na kojem vozač mora dati prednost svim vozilima koja se kreću cestom na koju on nailazi.",
+    "placement": "Znak mora biti postavljen na sporednu cestu neposredno prije njenog spajanja s cestom s prednošću prolaska. Znaku se dodaje isprekidana crta zaustavljanja (H15, H15-1 ili H15-2) koja označava mjesto na kolniku ispred kojeg se vozilo mora zaustaviti ako je potrebno propustit vozila ili ostale sudionike u prometu koji se kreću cestom s prednošću prolaska. Znak se može postaviti na semaforski stup.",
+    "title": "Raskrižje s cestom s prednošću prolaska"
+  },
+  {
+    "code": "B02",
+    "image": "20874.png",
+    "meaning": "Označava mjesto pred ulazom u raskrižje ili označava mjesto ispred prijelaza ceste preko željezničke pruge u istoj razini na kojem je vozač dužan zaustaviti vozilo.",
+    "placement": "Znaku se dodaje poprečna crta zaustavljanja na kolniku (H14, H14-1, H14-2, H14-3 ili H14-4) koja označava mjesto ispred koje se vozilo mora zaustaviti kako bi propustilo vozila ili ostale sudionike u prometu koji se kreću cestom s prednošću prolaska. Znak se može postaviti na semaforski stup.",
+    "title": "Obvezno zaustavljanje (STOP)"
+  },
+  {
+    "code": "B03",
+    "image": "20911.png",
+    "meaning": "Označava cestu, odnosno dio ceste, na kojem je zabranjen promet svim vozilima u oba smjera.",
+    "title": "Zabrana prometa u oba smjera"
+  },
+  {
+    "code": "B04",
+    "image": "20916.png",
+    "meaning": "Označava cestu, odnosno dio ceste, na kojem je zabranjen promet vozilima iz smjera prema kojem je okrenut znak.",
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Zabrana ulaska"
+  },
+  {
+    "code": "B05",
+    "image": "20921.png",
+    "meaning": "Označava suženi dio ceste na kojem vozila iz suprotnog smjera imaju prednost prolaska.",
+    "placement": "Znakovi se postavljaju ispred suženog dijela ceste. Za vozila iz suprotnog smjera ispred suženog dijela ceste mora biti postavljen znak »prednost prolaza prema vozilima iz suprotnog smjera« (C01).",
+    "title": "Prednost vozila iz suprotnog smjera"
+  },
+  {
+    "code": "B06",
+    "image": "20940.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem je zabranjen promet svim motornim vozilima, osim mopedima i motociklima bez prikolice.",
+    "title": "Zabrana prometa za određena motorna vozila"
+  },
+  {
+    "code": "B07",
+    "image": "20945.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem je zabranjen promet autobusima.",
+    "title": "Zabrana prometa za autobuse"
+  },
+  {
+    "code": "B08",
+    "image": "20950.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem, je zabranjen promet teretnim motornim vozilima.",
+    "placement": "Ako je na znaku ispod simbola ili unutar piktograma teretnog motornog vozila upisana najveća dopuštena masa, zabrana vrijedi samo za ona teretna motorna vozila čija najveća dopuštena masa premašuje upisanu.",
+    "title": "Zabrana prometa za teretna vozila"
+  },
+  {
+    "code": "B09",
+    "image": "20987.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima koja prevoze tvari opasne za okoliš sukladno posebnim propisima.",
+    "title": "Zabrana prijevoza tvari opasnih za okoliš"
+  },
+  {
+    "code": "B10",
+    "image": "20992.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem je zabranjen promet vozilima koja prevoze eksploziv i lako zapaljive tvari sukladno posebnom propisu.",
+    "title": "Zabrana prijevoza eksplozivnih i zapaljivih tvari"
+  },
+  {
+    "code": "B11",
+    "image": "21001.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem je zabranjen promet motornim vozilima koja prevoze opasne tvari sukladno posebnom propisu.",
+    "title": "Zabrana prijevoza opasnih tvari"
+  },
+  {
+    "code": "B12",
+    "image": "21010.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet za sva motorna vozila koja vuku priključno vozilo.",
+    "title": "Zabrana prometa za vozila s prikolicom"
+  },
+  {
+    "code": "B13",
+    "image": "21018.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet za teretna motorna vozila koja vuku priključno vozilo.",
+    "title": "Zabrana prometa za teretna vozila s prikolicom"
+  },
+  {
+    "code": "B14",
+    "image": "21461.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet traktorima.",
+    "title": "Zabrana prometa za traktore"
+  },
+  {
+    "code": "B15",
+    "image": "21467.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet motociklima, motornim triciklima, lakim četverociklima i četverociklima.",
+    "title": "Zabrana prometa za motocikle"
+  },
+  {
+    "code": "B16",
+    "image": "21473.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet za mopede i bicikliste.",
+    "title": "Zabrana prometa za mopede i bicikle"
+  },
+  {
+    "code": "B17",
+    "image": "21479.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet za bicikliste.",
+    "title": "Zabrana prometa za bicikle"
+  },
+  {
+    "code": "B18",
+    "image": "21507.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet zaprežnim vozilima ili jahačima",
+    "title": "Zabrana za zaprežna vozila ili jahače"
+  },
+  {
+    "code": "B19",
+    "image": "21530.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet za određene vrste vozila i sudionike u prometu.",
+    "title": "Zabrana za označene sudionike"
+  },
+  {
+    "code": "B20",
+    "image": "21549.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet svim motornim vozilima.",
+    "title": "Zabrana prometa za sva motorna vozila"
+  },
+  {
+    "code": "B21",
+    "image": "21554.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjeno kretanje pješaka.",
+    "title": "Zabrana za pješake"
+  },
+  {
+    "code": "B22",
+    "image": "21560.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima čija ukupna širina prelazi širinu označenu na prometnom znaku.",
+    "placement": "Širina slobodnog cestovnog profila mora biti najmanje 0,40 m iznad širine naznačene na znaku.",
+    "title": "Ograničenje širine"
+  },
+  {
+    "code": "B23",
+    "image": "21584.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima čija ukupna visina premašuje visinu označenu na prometnom znaku.",
+    "placement": "Visina slobodnog cestovnog profila mora biti najmanje 0,20 m veća od visine naznačene na znaku.",
+    "title": "Ograničenje visine"
+  },
+  {
+    "code": "B24",
+    "image": "21589.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima čija ukupna masa prelazi masu označenu na prometnom znaku.",
+    "title": "Ograničenje ukupne mase"
+  },
+  {
+    "code": "B25",
+    "image": "21856.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima s osovinskim opterećenjem većim od onoga označenog na prometnom znaku.",
+    "title": "Ograničenje osovinskog opterećenja"
+  },
+  {
+    "code": "B26",
+    "image": "21866.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjen promet vozilima čija ukupna dužina prekoračuje dužinu naznačenu na prometnom znaku.",
+    "title": "Ograničenje duljine"
+  },
+  {
+    "code": "B27",
+    "image": "21872.png",
+    "meaning": "Označava najmanju udaljenost između vozila u kretanju koje se vozači moraju pridržavati.",
+    "title": "Najmanji razmak između vozila"
+  },
+  {
+    "code": "B28",
+    "image": "21879.png",
+    "meaning": "Označavaju mjesto na kojem je zabranjeno skretanje ulijevo (B28) ili desno (B28-1).",
+    "variants": [
+      "B28-1.png"
+    ],
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Zabrana skretanja"
+  },
+  {
+    "code": "B29",
+    "image": "21902.png",
+    "meaning": "Označava mjesto na kojem je zabranjeno polukružno okretanje.",
+    "placement": "Znak se može postaviti na središnju traku, prometni otok ili semaforski stup.",
+    "title": "Zabrana polukružnog okretanja"
+  },
+  {
+    "code": "B30",
+    "image": "21954.png",
+    "meaning": "Označava cestu ili dio ceste kojim se vozila u idealnim uvjetima ne smiju kretati brzinom (u km/h) većom od označene na znaku.",
+    "title": "Ograničenje brzine"
+  },
+  {
+    "code": "B31",
+    "image": "21961.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je zabranjeno pretjecanje svih motornih vozila osim mopeda i motocikala bez prikolice.",
+    "title": "Zabrana pretjecanja"
+  },
+  {
+    "code": "B32",
+    "image": "21972.png",
+    "meaning": "Označava cestu ili dio ceste na kojem je teretnim motornim vozilima, čija najveća dopuštena masa premašuje 3,5 t, zabranjeno pretjecanje drugih motornih vozila, osim mopeda i motocikla bez prikolice.",
+    "title": "Zabrana pretjecanja za teretna vozila"
+  },
+  {
+    "code": "B33",
+    "image": "21978.png",
+    "meaning": "Označavaju mjesto na cesti na kojem se vozilo mora zaustaviti radi carinske kontrole (B33), cestarine (B33-1) ili nadzora koji obavlja policija ili vojska (B33-2).",
+    "variants": [
+      "B33-1.png",
+      "B33-2.png"
+    ],
+    "placement": "Znak B33-1 može se upotrijebiti za označavanje blizine i drugih mjesta na kojima se vozilo mora zaustaviti. U tom slučaju riječi »CESTARINA – PEAGE« zamjenjuju se odgovarajućim natpisom koji označava razlog obaveze zaustavljanja.",
+    "title": "Obvezno zaustavljanje radi kontrole"
+  },
+  {
+    "code": "B34",
+    "image": "21985.png",
+    "meaning": "Označava cestu ili dio ceste na kojem se uređajem na vozilu ne smiju davati zvučni znakovi, osim u slučaju neposredne opasnosti.",
+    "title": "Zabrana davanja zvučnih znakova"
+  },
+  {
+    "code": "B35",
+    "image": "22179.png",
+    "meaning": "Označava prostor uz cestu na kojem je zabranjeno fotografiranje, snimanje, skiciranje i sl.",
+    "title": "Zabrana snimanja"
+  },
+  {
+    "code": "B36",
+    "image": "22190.png",
+    "meaning": "Označava stranu ceste na kojoj je zabranjeno zaustavljanje i parkiranje vozila.",
+    "title": "Zabrana zaustavljanja i parkiranja"
+  },
+  {
+    "code": "B37",
+    "image": "22197.png",
+    "meaning": "Označava stranu ceste na kojoj je zabranjeno parkiranje vozila.",
+    "title": "Zabrana parkiranja"
+  },
+  {
+    "code": "B38",
+    "image": "22204.png",
+    "meaning": "Označava cestu ili dio ceste na kojem se vozila u idealnim uvjetima moraju kretati najmanjom brzinom (u km/h) koja je naznačena na znaku.",
+    "title": "Najmanja dopuštena brzina"
+  },
+  {
+    "code": "B39",
+    "image": "22209.png",
+    "meaning": "Označava dio ceste na kojoj motorna vozila, osim mopeda i motocikla, moraju imati lance za snijeg na pogonskim kotačima ako je kolnik prekriven snijegom.",
+    "placement": "Znak se prema potrebi može ukloniti u skladu s programom zimske službe.",
+    "title": "Obvezni lanci za snijeg"
+  },
+  {
+    "code": "B40",
+    "image": "22218.png",
+    "meaning": "Označava prometnu površinu koja je namijenjena isključivo za kretanje biciklista.",
+    "title": "Biciklistička staza"
+  },
+  {
+    "code": "B41",
+    "image": "22316.png",
+    "meaning": "Označava posebno izgrađenu pješačku stazu ili nogostup kojim se pješaci moraju kretati, a zabranjeno je kretanje drugim sudionicima u prometu.",
+    "title": "Pješačka staza"
+  },
+  {
+    "code": "B42",
+    "image": "22322.png",
+    "meaning": "Označavaju posebno izgrađenu stazu kojom se pješaci i biciklisti moraju kretati, a zabranjeno je kretanje drugim sudionicima u prometu.",
+    "variants": [
+      "B42-1.png"
+    ],
+    "title": "Odvojena staza za pješake i bicikliste"
+  },
+  {
+    "code": "B43",
+    "image": "22348.png",
+    "meaning": "Označava posebno izgrađenu stazu kojom se pješaci i biciklisti moraju kretati, gdje nisu posebno odvojene pješačka i biciklistička površina, a kretanje biciklista je prilagođeno kretanju pješaka.",
+    "placement": "Znak se postavlja u skladu s uvjetima za izvođenje pješačko-biciklističke staze iz pravilnika o biciklističkoj infrastrukturi.",
+    "title": "Zajednička pješačko-biciklistička staza"
+  },
+  {
+    "code": "B44",
+    "image": "22355.png",
+    "meaning": "Označava stazu kojom se moraju kretati jahači, a zabranjeno je kretanje drugim sudionicima u prometu.",
+    "title": "Staza za jahače"
+  },
+  {
+    "code": "B45",
+    "image": "22360.png",
+    "meaning": "Označavaju smjerove kojima se vozila moraju kretati.",
+    "variants": [
+      "B45-1.png",
+      "B45-2.png",
+      "B45-3.png",
+      "B45-4.png",
+      "B45-5.png",
+      "B45-6.png"
+    ],
+    "placement": "Znakovi se postavljaju na raskrižju cesta. Znakovi se mogu postaviti na semaforski stup.",
+    "title": "Obvezni smjer"
+  },
+  {
+    "code": "B46",
+    "image": "22374.png",
+    "meaning": "Označavaju dozvoljene smjerove kojima se vozila mogu kretati.",
+    "variants": [
+      "B46-1.png",
+      "B46-2.png"
+    ],
+    "placement": "Znakovi se mogu postaviti na semaforski stup.",
+    "title": "Dopušteni smjerovi"
+  },
+  {
+    "code": "B47",
+    "image": "22380.png",
+    "meaning": "Označavaju kolnik ili dio kolnika kojim se vozila moraju kretati pri obilaženju pješačkih otoka, otoka za usmjeravanje prometa i drugih objekata na kolniku.",
+    "variants": [
+      "B47-1.png",
+      "B47-2.png"
+    ],
+    "placement": "Znakovi se postavljaju na vrh ili rub pješačkog otoka, odnosno otoka za usmjeravanje prometa ili ispred drugih objekata na kolniku ceste.",
+    "title": "Obvezno obilaženje"
+  },
+  {
+    "code": "B48",
+    "image": "22389.png",
+    "meaning": "Označava dio ceste na kojem vozila moraju imati upaljena kratka svjetla na vozilu.",
+    "placement": "Posebni uvjeti za postavljanje znaka",
+    "title": "Obvezna kratka svjetla"
+  },
+  {
+    "code": "C01",
+    "image": "64020.png",
+    "meaning": "Obavješćuje vozača da na uskom prolazu ima pravo prednosti prema vozilima koja dolaze iz suprotnog smjera.",
+    "placement": "Znak se postavlja ispred suženog dijela na cesti, a na suprotnoj se strani suženog dijela ceste postavlja znak »prednost prolaska za vozila iz suprotnog smjera« (B05).",
+    "title": "Prednost pred vozilima iz suprotnog smjera"
+  },
+  {
+    "code": "C02",
+    "image": "64010.png",
+    "meaning": "Označavaju mjesto na kolniku na kojem se nalazi obilježen pješački ili pješačko-biciklistički prijelaz (C02), odnosno obilježen prijelaz biciklističke staze ili trake preko kolnika (C02-1).",
+    "variants": [
+      "C02-1.png"
+    ],
+    "placement": "Kada je na kolniku obilježen pješački i biciklistički prijelaz postavlja se samo znak C02. Znakovi se postavljaju samo neposredno ispred obilježenoga pješačkog (H19) i/ili biciklističkog prijelaza (H20). Znakovi se mogu postaviti na semaforski stup.",
+    "title": "Obilježeni pješački ili biciklistički prijelaz"
+  },
+  {
+    "code": "C03",
+    "image": "63992.png",
+    "meaning": "Označava mjesta na cesti kojima se djeca kreću često ili u većem broju (primjerice: pješački prijelaz ispred škole, vrtića, igrališta i sličnih prostora).",
+    "title": "Mjesto na kojem prelaze djeca"
+  },
+  {
+    "code": "C04",
+    "image": "63986.png",
+    "meaning": "Označava mjesto na kojem se nalazi podzemni ili nadzemni pješački prolaz.",
+    "placement": "Znak se postavlja samo neposredno ispred obilježenoga pješačkog prolaza, odnosno iznad njega.",
+    "title": "Podzemni ili nadzemni pješački prolaz"
+  },
+  {
+    "code": "C05",
+    "image": "63979.png",
+    "meaning": "Obavješćuju sudionike u prometu o jednosmjernoj cesti.",
+    "variants": [
+      "C05-1.png"
+    ],
+    "placement": "Znakovi se postavljaju uzduž ceste s jednosmjernim prometom i to na mjestima na kojima je vozaču, koji se kreće tom cestom, odnosno koji ulazi na jednosmjernu cestu, potrebno dati obavijest o jednosmjernom prometu. Znak C05 postavlja se na cesti s jednosmjernim prometom, a znak C05-1 postavlja se na kraku »T-raskrižja« kojim vozač ulazi na jednosmjernu cestu. Znak se može postaviti na semaforski stup.",
+    "title": "Jednosmjerna cesta"
+  },
+  {
+    "code": "C06",
+    "image": "63964.png",
+    "meaning": "Označava cestu ili dio ceste na kojem vozila imaju prednost prolaska prema vozilima koja se kreću cestama koje se križaju s tom cestom ili dijelom te ceste.",
+    "placement": "Znak se postavlja, u pravilu, na glavnim prometnicama u naselju i na prilazu naselju i to ispred raskrižja. Znak se može postaviti na semaforski stup.",
+    "title": "Cesta s prednošću prolaska"
+  },
+  {
+    "code": "C07",
+    "image": "63957.png",
+    "meaning": "Označava mjesto na kojem se završava cesta ili dio ceste s prednošću prolaska.",
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Završetak ceste s prednošću prolaska"
+  },
+  {
+    "code": "C08",
+    "image": "63948.png",
+    "meaning": "Označava mjesto na kojem su postavljene naprave za smirivanje prometa.",
+    "title": "Naprave za smirivanje prometa"
+  },
+  {
+    "code": "C09",
+    "image": "63941.png",
+    "meaning": "Označava mjesto od kojeg prestaje zabrana pretjecanja svih motornih vozila, osim motocikala bez prikolice i mopeda.",
+    "placement": "Znak se postavlja na mjestu na cesti na kojem prestaje vrijediti zabrana pretjecanja svih motornih vozila, osim motocikala bez prikolice i mopeda.",
+    "title": "Prestanak zabrane pretjecanja"
+  },
+  {
+    "code": "C10",
+    "image": "63931.png",
+    "meaning": "Označava mjesto od kojeg prestaje zabrana pretjecanja teretnim vozilima.",
+    "placement": "Znak se postavlja na mjestu na cesti od kojeg prestaje vrijediti zabrana pretjecanja za teretna vozila.",
+    "title": "Prestanak zabrane pretjecanja za teretna vozila"
+  },
+  {
+    "code": "C11",
+    "image": "63923.png",
+    "meaning": "Označava mjesto od kojeg prestaje ograničenje brzine.",
+    "placement": "Znak se postavlja na mjestu na cesti od kojeg prestaje vrijediti ograničenje brzine.",
+    "title": "Prestanak ograničenja brzine"
+  },
+  {
+    "code": "C12",
+    "image": "63916.png",
+    "meaning": "Označava mjesto od kojeg prestaje propisana najmanja dopuštena brzina.",
+    "placement": "Znak se postavlja na mjestu na cesti od kojeg prestaje vrijediti najmanja dopuštena brzina.",
+    "title": "Prestanak najmanje dopuštene brzine"
+  },
+  {
+    "code": "C13",
+    "image": "63904.png",
+    "meaning": "Označava mjesto na cesti od kojeg prestaje zabrana davanja zvučnih znakova.",
+    "placement": "Znak se postavlja na mjestu od kojeg prestaje vrijediti zabrana davanja zvučnih znakova.",
+    "title": "Prestanak zabrane davanja zvučnih znakova"
+  },
+  {
+    "code": "C14",
+    "image": "63895.png",
+    "meaning": "Označava mjesto na cesti od kojeg prestaju vrijediti sve zabrane na toj cesti.",
+    "title": "Prestanak svih zabrana"
+  },
+  {
+    "code": "C15",
+    "image": "63888.png",
+    "meaning": "Označava mjesto na cesti od kojeg prestaje vrijediti obaveza upotrebe lanaca za snijeg.",
+    "placement": "Znak se postavlja i uklanja u skladu s programom zimske službe.",
+    "title": "Prestanak obveze uporabe lanaca za snijeg"
+  },
+  {
+    "code": "C16",
+    "image": "63881.png",
+    "meaning": "Označava mjesto na kojem završava biciklistička staza ili traka.",
+    "title": "Završetak biciklističke staze"
+  },
+  {
+    "code": "C17",
+    "image": "63874.png",
+    "meaning": "Označava mjesto na kojem završava pješačka staza.",
+    "title": "Završetak pješačke staze"
+  },
+  {
+    "code": "C18",
+    "image": "63866.png",
+    "meaning": "Označava mjesto na kojem završava staza za pješake i bicikliste.",
+    "title": "Završetak odvojene staze za pješake i bicikliste"
+  },
+  {
+    "code": "C19",
+    "image": "63861.png",
+    "meaning": "Označava mjesto na kojem završava pješačko-biciklistička staza.",
+    "title": "Završetak zajedničke pješačko-biciklističke staze"
+  },
+  {
+    "code": "C20",
+    "image": "63849.png",
+    "meaning": "Označava mjesto na kojem završava staza za jahače.",
+    "title": "Završetak staze za jahače"
+  },
+  {
+    "code": "C21",
+    "image": "63843.png",
+    "meaning": "Označava mjesto na kojem završava obaveza paljenja kratkih svjetala na vozilu.",
+    "title": "Prestanak obveze paljenja kratkih svjetala"
+  },
+  {
+    "code": "C22",
+    "image": "63833.png",
+    "meaning": "Označava područje, odnosno zonu kojom se vozila ne smiju kretati brzinom (u km/h) većom od one što je označena na znaku.",
+    "title": "Zona ograničene brzine"
+  },
+  {
+    "code": "C23",
+    "image": "63827.png",
+    "meaning": "Označava mjesto na kojem prestaje ograničenje brzine u određenom području, odnosno zoni.",
+    "title": "Završetak zone ograničene brzine"
+  },
+  {
+    "code": "C24",
+    "image": "63818.png",
+    "meaning": "Označava mjesto u naselju iz kojeg se ulazi u zonu u kojoj je provedeno opće ograničenje trajanja parkiranja na određeno vrijeme, bez obzira na to plaća li se naknada za parkiranje na određeno vrijeme ili ne.",
+    "title": "Zona ograničenog parkiranja"
+  },
+  {
+    "code": "C25",
+    "image": "63810.png",
+    "meaning": "Označava mjesto u naselju na kojem se izlazi iz zone u kojoj je provedeno opće ograničenje trajanja parkiranja na određeno vrijeme.",
+    "title": "Završetak zone ograničenog parkiranja"
+  },
+  {
+    "code": "C26",
+    "image": "63800.png",
+    "meaning": "Označava područje namijenjeno kretanju pješaka, a zabranjeno je za kretanje vozila na motorni pogon.",
+    "title": "Pješačka zona"
+  },
+  {
+    "code": "C27",
+    "image": "63793.png",
+    "meaning": "Označava mjesto na kojem prestaje zabrana kretanja za vozila na motorni pogon.",
+    "title": "Završetak pješačke zone"
+  },
+  {
+    "code": "C28",
+    "image": "63787.png",
+    "meaning": "Označava mjesto u naselju na kojem se ulazi u područje u kojem se ne smije voziti brže od brzine hoda pješaka jer je dječja igra svugdje dopuštena.",
+    "title": "Područje smirenog prometa"
+  },
+  {
+    "code": "C29",
+    "image": "63781.png",
+    "meaning": "Označava mjesto na kojem se izlazi iz područja smirenog prometa.",
+    "title": "Završetak područja smirenog prometa"
+  },
+  {
+    "code": "C30",
+    "image": "63772.png",
+    "meaning": "Označava mjesto na kojem se ulazi u zonu zelenih površina namijenjenih za pješake i bicikliste.",
+    "title": "Zelena zona za pješake i bicikliste"
+  },
+  {
+    "code": "C31",
+    "image": "63762.png",
+    "meaning": "Označava mjesto na kojem započinje područje u kojem se kreće veći broj slijepih i slabovidnih osoba.",
+    "title": "Područje kretanja slijepih i slabovidnih osoba"
+  },
+  {
+    "code": "C32",
+    "image": "63753.png",
+    "meaning": "Označava mjesto od kojeg prestaje područje u kojem se kreće veći broj slijepih ili slabovidnih osoba.",
+    "title": "Završetak područja kretanja slijepih i slabovidnih osoba"
+  },
+  {
+    "code": "C33",
+    "image": "63742.png",
+    "meaning": "Označava brzinu koja se u idealnim uvjetima preporučuje na određenom dijelu ceste.",
+    "title": "Preporučena brzina"
+  },
+  {
+    "code": "C34",
+    "image": "63735.png",
+    "meaning": "Označava mjesto na kojem prestaje preporučena brzina.",
+    "title": "Prestanak preporučene brzine"
+  },
+  {
+    "code": "C35",
+    "image": "63720.png",
+    "meaning": "Obavješćuje vozače o blizini mjesta ili mjestu na kojem pripadnici školske prometne jedinice osiguravaju prijelaz djece preko kolnika ili obilježenoga pješačkog prijelaza.",
+    "title": "Školska prometna jedinica"
+  },
+  {
+    "code": "C36",
+    "image": "63715.png",
+    "meaning": "Označava blizinu bolnice i upozorenje vozaču da svojim vozilom ne stvara suvišnu buku.",
+    "title": "Bolnica"
+  },
+  {
+    "code": "C37",
+    "image": "63708.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi ustanova hitne medicinske pomoći.",
+    "title": "Hitna medicinska pomoć"
+  },
+  {
+    "code": "C38",
+    "image": "63698.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi policijska postaja ili druge službe policije.",
+    "title": "Policija"
+  },
+  {
+    "code": "C39",
+    "image": "63692.png",
+    "meaning": "Označavaju prostor koji je određen ili posebno uređen za parkiranje vozila, parkiranje vozila u garaži (C39-1) ili za parkiranje vozila s vremenskim ograničenjem parkiranja (C39-2).",
+    "variants": [
+      "C39-1.png",
+      "C39-2.png"
+    ],
+    "title": "Parkiralište"
+  },
+  {
+    "code": "C40",
+    "image": "63678.png",
+    "meaning": "Označava prostor koji je određen ili posebno uređen za parkiranje vozila čiji vozači i putnici dalje nastavljaju putovanje javnim gradskim prijevozom.",
+    "title": "Parkiraj i nastavi javnim prijevozom"
+  },
+  {
+    "code": "C41",
+    "image": "63670.png",
+    "meaning": "Označavaju blizinu mjesta ili mjesto na kojem se nalazi telefon za pozive u slučaju nužde.",
+    "variants": [
+      "C41-1.png"
+    ],
+    "title": "Telefon za poziv u nuždi"
+  },
+  {
+    "code": "C42",
+    "image": "63655.png",
+    "meaning": "Označavaju blizinu mjesta ili mjesto na kojem se nalazi benzinska postaja (C42), benzinska postaja opskrbljena ukapljenim naftnim plinom (C42-1), benzinska postaja opskrbljena stlačenim prirodnim plinom (C42-2) ili postaja za punjenje električnih vozila (C42-3).",
+    "variants": [
+      "C42-1.png",
+      "C42-2.png",
+      "C42-3.png"
+    ],
+    "title": "Benzinska postaja i punionica"
+  },
+  {
+    "code": "C43",
+    "image": "63637.png",
+    "meaning": "Označava blizinu mjesta ili mjesto u kojem se mogu dobiti turističke obavijesti.",
+    "title": "Turističke obavijesti"
+  },
+  {
+    "code": "C44",
+    "image": "63631.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi hotel, hostel ili motel.",
+    "title": "Hotel, hostel ili motel"
+  },
+  {
+    "code": "C45",
+    "image": "63622.png",
+    "meaning": "Označavaju blizinu mjesta ili mjesto na kojem se nalazi restoran (C45) ili prehrambeno-smještajni objekt (C45-1).",
+    "variants": [
+      "C45-1.png"
+    ],
+    "title": "Restoran i smještaj"
+  },
+  {
+    "code": "C46",
+    "image": "63612.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi pitka voda.",
+    "placement": "Znak se postavlja samo na području parkirališta i odmorišta.",
+    "title": "Pitka voda"
+  },
+  {
+    "code": "C47",
+    "image": "63605.png",
+    "meaning": "Označava mjesto na kojem se nalazi autobusno stajalište.",
+    "placement": "Znak se postavlja na početku, odnosno ulaznom dijelu stajališta koji je usporedan s uzdužnom osi ceste, gledajući u smjeru kretanja.",
+    "title": "Autobusno stajalište"
+  },
+  {
+    "code": "C48",
+    "image": "63597.png",
+    "meaning": "Označava mjesto na kojem se nalazi tramvajsko stajalište.",
+    "placement": "Znak se postavlja na početku, odnosno ulaznom dijelu stajališta koji je usporedan s uzdužnom osi ceste, gledajući u smjeru kretanja.",
+    "title": "Tramvajsko stajalište"
+  },
+  {
+    "code": "C49",
+    "image": "63588.png",
+    "meaning": "Označava mjesto na kojem se nalazi taksi stajalište.",
+    "placement": "Znak se postavlja na ulaznom dijelu stajališta koji je usporedan s uzdužnom osi ceste, gledajući u smjeru kretanja.",
+    "title": "Taksi stajalište"
+  },
+  {
+    "code": "C50",
+    "image": "63580.png",
+    "meaning": "Označava blizinu ili mjesto zračne luke.",
+    "title": "Zračna luka"
+  },
+  {
+    "code": "C51",
+    "image": "63571.png",
+    "meaning": "Označavaju blizinu ili mjesto u kojem se nalazi luka – pristaništa (C51) ili trajektno pristanište (C51-1).",
+    "variants": [
+      "C51-1.png"
+    ],
+    "title": "Luka ili trajektno pristanište"
+  },
+  {
+    "code": "C52",
+    "image": "63555.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi luka za sportska i turistička plovila.",
+    "title": "Luka za sportska i turistička plovila"
+  },
+  {
+    "code": "C53",
+    "image": "63548.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi kavana.",
+    "title": "Kavana"
+  },
+  {
+    "code": "C54",
+    "image": "63543.png",
+    "meaning": "Označavaju blizinu terena ili teren uređen za kampiranje pod šatorima (C54), boravak u prikolicama (C54-1) ili vozilima (C54-2) te mjesto na kojem se ispuštaju otpadne voze iz kamperskih vozila (C54-3).",
+    "variants": [
+      "C54-1.png",
+      "C54-2.png",
+      "C54-3.png"
+    ],
+    "title": "Kamp"
+  },
+  {
+    "code": "C55",
+    "image": "63525.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi teren uređen za izletnike.",
+    "title": "Izletište"
+  },
+  {
+    "code": "C56",
+    "image": "63519.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi planinarski dom i uređen teren za izletnike.",
+    "title": "Planinarski dom"
+  },
+  {
+    "code": "C57",
+    "image": "63513.png",
+    "meaning": "Označava blizinu mjesta ili mjesto na kojem se nalazi aparat za gašenje požara.",
+    "title": "Aparat za gašenje požara"
+  },
+  {
+    "code": "C58",
+    "image": "63503.png",
+    "meaning": "Označava blizinu mjesta ili mjesto u kojem se nalazi služba za pružanje pomoći u slučaju kvara na vozilu.",
+    "title": "Pomoć u slučaju kvara"
+  },
+  {
+    "code": "C59",
+    "image": "63495.png",
+    "meaning": "Označavaju blizinu mjesta na kojem se nalazi radionica za popravak vozila (C59) i/ili popravak pneumatika (C59-1).",
+    "variants": [
+      "C59-1.png"
+    ],
+    "title": "Radionica za popravak vozila ili guma"
+  },
+  {
+    "code": "C60",
+    "image": "63480.png",
+    "meaning": "Označava blizinu mjesta na kojem se nalazi javni nužnik.",
+    "placement": "Znak se postavlja samo na parkiralištima i odmorištima.",
+    "title": "Javni nužnik"
+  },
+  {
+    "code": "C61",
+    "image": "63468.png",
+    "meaning": "Označava blizinu mjesta na kojem se nalazi praonica vozila.",
+    "title": "Praonica vozila"
+  },
+  {
+    "code": "C62",
+    "image": "63462.png",
+    "meaning": "Označava područje čujnosti radiopostaje koja daje službene obavijesti o stanju na cestama, čiji su naziv i frekventno područje upisani na znaku.",
+    "title": "Radio s obavijestima o stanju na cestama"
+  },
+  {
+    "code": "C63",
+    "image": "63453.png",
+    "meaning": "Označava mjesto na cesti odakle se cesta pruža po vodozaštitnom području i gdje svi vozači moraju biti osobito oprezni.",
+    "title": "Vodozaštitno područje"
+  },
+  {
+    "code": "C64",
+    "image": "63448.png",
+    "meaning": "Označava mjesto odakle počinje autocesta.",
+    "title": "Autocesta"
+  },
+  {
+    "code": "C65",
+    "image": "63439.png",
+    "meaning": "Označava mjesto na kojem završava autocesta.",
+    "title": "Završetak autoceste"
+  },
+  {
+    "code": "C66",
+    "image": "63432.png",
+    "meaning": "Označava mjesto na kojem počinje cesta namijenjena isključivo za promet motornih vozila ili brza cesta.",
+    "title": "Brza cesta ili cesta za motorna vozila"
+  },
+  {
+    "code": "C67",
+    "image": "63425.png",
+    "meaning": "Označava mjesto na kojem završava cesta namijenjena isključivo prometu motornih vozila ili brza cesta.",
+    "title": "Završetak brze ceste ili ceste za motorna vozila"
+  },
+  {
+    "code": "C68",
+    "image": "63414.png",
+    "meaning": "Označava blizinu i položaj ceste koja nema izlaza (slijepa cesta).",
+    "title": "Slijepa cesta"
+  },
+  {
+    "code": "C69",
+    "image": "63409.png",
+    "meaning": "Označava cestu kojom se vozilo mora kretati do tog raskrižja, a radi ostvarenja željenog skretanja ulijevo.",
+    "placement": "Znak se postavlja na prvo raskrižje ispred onoga na kojem je zabranjeno skretanje ulijevo.",
+    "title": "Smjer za željeno skretanje ulijevo"
+  },
+  {
+    "code": "C70",
+    "image": "63397.png",
+    "meaning": "Označavaju mjesto ili blizinu mjesta na kojem je izgrađena posebna površina kolnika za prisilno zaustavljanje vozila.",
+    "variants": [
+      "C70-1.png"
+    ],
+    "placement": "Znak C70 postavlja se 250 m (iznimno 150 m), u pravilu prije ugibališta te na ugibalištu u čijoj blizini nema SOS telefon, a znak C70-1 se postavlja na ugibalište na kojem se nalazi SOS telefon.",
+    "title": "Površina za prisilno zaustavljanje"
+  },
+  {
+    "code": "C71",
+    "image": "63379.png",
+    "meaning": "Označava planinski prijevoj s nadmorskom visinom.",
+    "title": "Planinski prijevoj"
+  },
+  {
+    "code": "C72",
+    "image": "63371.png",
+    "meaning": "Označava ime rijeke preko koje cesta prelazi.",
+    "title": "Rijeka"
+  },
+  {
+    "code": "C73",
+    "image": "63365.png",
+    "meaning": "Označava naziv i dužinu tunela.",
+    "placement": "Znak se postavlja na ulazu u tunel. Ispod znaka mogu se postaviti umetnuti znakovi »ograničenje brzine« (B30), »zabrana pretjecanja za sva motorna vozila, osim mopeda i motocikla bez prikolice« (B31), »zabrana pretjecanja za teretna motorna vozila« (B32) i »zabrana zaustavljanja i parkiranja« (B36) na bijeloj podlozi.",
+    "title": "Naziv i duljina tunela"
+  },
+  {
+    "code": "C74",
+    "image": "63359.png",
+    "meaning": "Označava naziv i dužinu cestovne građevine od posebnog značenja (vijadukt i sl.).",
+    "title": "Cestovna građevina"
+  },
+  {
+    "code": "C75",
+    "image": "63350.png",
+    "meaning": "Označava blizinu mjesta ili mjesto gdje divlje životinje imaju posebno izgrađen objekt za prelazak iznad ceste.",
+    "placement": "Znak se postavlja uz cestu ili na sam objekt ili na udaljenosti do 300 m od prijelaza.",
+    "title": "Prijelaz za divlje životinje"
+  },
+  {
+    "code": "C76",
+    "image": "63345.png",
+    "meaning": "Označava naziv mjesta (naselja) u koje ulazi cesta i granicu od koje počinje to mjesto.",
+    "placement": "Znak se postavlja na mjestu ulaza u naselje i označava s kojeg se mjesta moraju primjenjivati prometni propisi u naselju.",
+    "title": "Početak naselja"
+  },
+  {
+    "code": "C77",
+    "image": "63334.png",
+    "meaning": "Označava mjesto na kojem završava naselje kroz koje prolazi cesta.",
+    "placement": "Znak se postavlja na mjestu završetka naselja i označava od kojeg se mjesta prestaju primjenjivati prometni propisi u naselju.",
+    "title": "Završetak naselja"
+  },
+  {
+    "code": "C78",
+    "image": "63324.png",
+    "meaning": "Označavaju mjesto prema kojem vodi cesta na koju putokaz upućuje.",
+    "variants": [
+      "C78-1.png"
+    ],
+    "placement": "Znakovi se postavljaju na raskrižju na mjestu na kojem počinje cesta na koju se znak odnosi. Znakovi se mogu postaviti na semaforski stup. Znakovi C78 i C78-1 mogu se postaviti u četvrtom stupnju daljinskog vođenja prometa.",
+    "title": "Putokaz"
+  },
+  {
+    "code": "C79",
+    "image": "63308.png",
+    "meaning": "Označavaju mjesta prema kojem vodi biciklistička ruta.",
+    "variants": [
+      "C79-1.png",
+      "C79-2.png",
+      "C79-3.png",
+      "C79-example2.png"
+    ],
+    "placement": "Znakovi se postavljaju u zoni raskrižja samostalno, a iznimno ispod znakova obavijesti ili turističke signalizacije. Znak C79 može se postaviti na semaforski stup. Na državnim cestama, u pravilu, se označavaju biciklističke rute koje povezuju mjesta prema kojem vodi biciklistička ruta razvrstana u europsku biciklističku rutu »EuroVelo« i/ili u osnovnu mrežu biciklističkih ruta Republike Hrvatske.",
+    "title": "Biciklistički putokaz"
+  },
+  {
+    "code": "C80",
+    "image": "63290.png",
+    "meaning": "Označava smjer ceste prema zračnoj luci.",
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Smjer prema zračnoj luci"
+  },
+  {
+    "code": "C81",
+    "image": "63283.png",
+    "meaning": "Označavaju smjer prema autocesti ili brzoj cesti.",
+    "variants": [
+      "C81-1.png"
+    ],
+    "placement": "Znak C81 postavlja se na raskrižju na kojem se ulazi na autocestu ili brzu cestu, a znak C81-1 postavlja se na raskrižjima koja upućuju ili se nalaze u smjeru autoceste ili brze ceste. Znakovi se mogu postavljati u četvrtom stupnju daljinskog vođenja prometa. Znak C81 i C81-1 mogu se postaviti na semaforski stup.",
+    "title": "Smjer prema autocesti ili brzoj cesti"
+  },
+  {
+    "code": "C82",
+    "image": "63268.png",
+    "meaning": "Označava smjer prema značajnom objektu ili sadržaju na odmorištu.",
+    "placement": "Znak se, u pravilu, postavlja na autocestama i brzim cestama.",
+    "title": "Smjer prema sadržajima na odmorištu"
+  },
+  {
+    "code": "C83",
+    "image": "63262.png",
+    "meaning": "Označavaju mjesto prestrojavanja vozila na raskrižju cesta s više prometnih traka.",
+    "variants": [
+      "C83-1.png",
+      "C83-2.png"
+    ],
+    "placement": "Znakovi se mogu postavljati u trećem stupnju daljinskog vođenja prometa.",
+    "title": "Prestrojavanje na raskrižju"
+  },
+  {
+    "code": "C84",
+    "image": "63249.png",
+    "meaning": "Označava mjesto na kojem se otvara prometna traka za kretanje vozila javnog prijevoza putnika.",
+    "title": "Početak trake za javni prijevoz"
+  },
+  {
+    "code": "C85",
+    "image": "63236.png",
+    "meaning": "Označava mjesto na kojem se zatvara prometna traka za kretanje vozila javnog prijevoza putnika.",
+    "title": "Završetak trake za javni prijevoz"
+  },
+  {
+    "code": "C86",
+    "image": "63231.png",
+    "meaning": "Označava simbolom ili tekstom prometnu traku kojom se kreću samo vozila javnog prijevoza putnika.",
+    "title": "Traka za javni prijevoz"
+  },
+  {
+    "code": "C87",
+    "image": "63221.png",
+    "meaning": "Označava mjesto gdje počinje dodatna prometna traka za kretanje vozila u istom smjeru.",
+    "title": "Početak dodatne prometne trake"
+  },
+  {
+    "code": "C88",
+    "image": "63215.png",
+    "meaning": "Označava mjesto gdje završava dodatna prometna traka za kretanje vozila u istom smjeru.",
+    "title": "Završetak dodatne prometne trake"
+  },
+  {
+    "code": "C89",
+    "image": "63204.png",
+    "meaning": "Označava mjesto gdje počinje prometna traka kojom se moraju kretati spora vozila koja se kreću brzinom manjom od brzine određene umetnutim znakom.",
+    "placement": "Na autocestama i brzim cestama, znak se mora postaviti i 250 m prije otvaranja prometne trake. Znakovi se moraju postaviti i na lijevoj strani kolnika na cestama s odvojenim kolničkim trakama.",
+    "title": "Početak trake za spora vozila"
+  },
+  {
+    "code": "C90",
+    "image": "63194.png",
+    "meaning": "Označava mjesto gdje završava prometna traka kojom se moraju kretati spora vozila koja se kreću brzinom manjom od brzine određene umetnutim znakom.",
+    "placement": "Na autocestama i brzim cestama, znak se mora postaviti i 250 m prije zatvaranja prometne trake. Znakovi se moraju postaviti i na lijevoj strani kolnika na cestama s odvojenim kolničkim trakama.",
+    "title": "Završetak trake za spora vozila"
+  },
+  {
+    "code": "C91",
+    "image": "63187.png",
+    "meaning": "Označava udaljenost do početka prometne trake za izlaz s autoceste ili brze ceste.",
+    "placement": "Znak se postavlja, u pravilu, kada je prometna traka za izlaz s autoceste ili brze ceste kraća od propisane dužine te na završetku autoceste ili brze ceste.",
+    "title": "Udaljenost do izlazne trake"
+  },
+  {
+    "code": "C92",
+    "image": "63178.png",
+    "meaning": "Označava mjesto izlaska s autoceste ili brze ceste.",
+    "placement": "Znak se postavlja na vrhu razdjelnog otoka.",
+    "title": "Izlaz s autoceste ili brze ceste"
+  },
+  {
+    "code": "C93",
+    "image": "63169.png",
+    "meaning": "Označavaju nailazak na mjesto na kojem se nalazi odmorišna postaja s uslužnim sadržajima i prostor za odmor putnika.",
+    "title": "Odmorište",
+    "variants": [
+      "C93-1.png",
+      "C93-2.png"
+    ]
+  },
+  {
+    "code": "C94",
+    "image": "63156.png",
+    "meaning": "Označava slobodan broj parkirališnih mjesta, u pravilu, za teretna vozila.",
+    "placement": "Znak se postavlja, u pravilu, na parkirališta za teretna vozila i autobuse samo na cestama koje su dio transeuropske cestovne mreže ukoliko na istima postoji sustav detekcije slobodnih parkirališnih mjesta. Znak se može postaviti i na drugim cestama uz usklađivanje boje znaka.",
+    "title": "Slobodna parkirališna mjesta"
+  },
+  {
+    "code": "C95",
+    "image": "63145.png",
+    "meaning": "Označava kojim je vrstama vozila i sudionika u prometu zabranjeno kretanje autocestom ili brzom cestom.",
+    "title": "Zabrane na autocesti ili brzoj cesti"
+  },
+  {
+    "code": "C96",
+    "image": "63138.png",
+    "meaning": "Označava nailazak na objekt za naplatu cestarine.",
+    "placement": "Znak se postavlja iznad prometnih traka.",
+    "title": "Najava naplate cestarine"
+  },
+  {
+    "code": "C97",
+    "image": "63129.png",
+    "meaning": "Označava nailazak na objekt za naplatu cestarine.",
+    "title": "Približavanje naplati cestarine"
+  },
+  {
+    "code": "C98",
+    "image": "63121.png",
+    "meaning": "Označava mjesto prestrojavanja vozila ispred objekta naplate cestarine prema načinu naplate cestarine.",
+    "title": "Prestrojavanje pred naplatom cestarine"
+  },
+  {
+    "code": "C99",
+    "image": "63111.png",
+    "meaning": "Označavaju vrste način plaćanja cestarine na objektu naplate cestarine.",
+    "variants": [
+      "C99-1.png",
+      "C99-2.png",
+      "C99-3.png",
+      "C99-4.png"
+    ],
+    "title": "Način plaćanja cestarine"
+  },
+  {
+    "code": "C100",
+    "image": "63096.png",
+    "meaning": "Označava pravac i smjer obilaska preko naseljenog mjesta.",
+    "placement": "Kod daljnjeg usmjeravanja prometa znaku se mora dodati dopunska ploča s natpisom »OBILAZAK …km«.",
+    "title": "Pravac i smjer obilaska"
+  },
+  {
+    "code": "C101",
+    "image": "63088.png",
+    "meaning": "Označava smjer privremenog obilaska.",
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Smjer privremenog obilaska"
+  },
+  {
+    "code": "C102",
+    "image": "63080.png",
+    "meaning": "Označava smjer privremenog obilaska prema naseljenom mjestu ispisanom na znaku.",
+    "placement": "Znak se može postaviti na semaforski stup.",
+    "title": "Obilazak prema naseljenom mjestu"
+  },
+  {
+    "code": "C103",
+    "image": "63073.png",
+    "meaning": "Obavješćuje sudionike u prometu o blizini dijela ceste na kojoj se izvode radovi na cesti i datumu početka i završetka radova.",
+    "title": "Najava radova s datumima"
+  },
+  {
+    "code": "C104",
+    "image": "63066.png",
+    "meaning": "Služi za privremeno prekrivanje prometnog znaka ili za privremeno prekrivanje naziva naseljenog mjesta na prometnim znakovima obavijesti za vođenje prometa kad nisu u funkciji.",
+    "title": "Privremeno prekrivanje znaka"
+  },
+  {
+    "code": "C105",
+    "image": "63056.png",
+    "meaning": "Obavješćuje vozača o blizini mjesta gdje se izvode radovi i gdje se promet naizmjence jednosmjerno propušta.",
+    "title": "Naizmjenično propuštanje prometa"
+  },
+  {
+    "code": "C106",
+    "image": "63049.png",
+    "meaning": "Obavješćuju i označavaju smjer te način preusmjeravanja prometa prilikom privremenih regulacija prometa.",
+    "variants": [
+      "C106-1.png",
+      "C106-2.png",
+      "C106-3.png"
+    ],
+    "placement": "Znak se postavlja na minimalnoj udaljenosti od 200 m prije mjesta preusmjeravanja prometa.",
+    "title": "Privremeno preusmjeravanje prometa"
+  },
+  {
+    "code": "C107",
+    "image": "63034.png",
+    "meaning": "Obavješćuju i označavaju smjer te način preusmjeravanja prometa.",
+    "variants": [
+      "C107-1.png",
+      "C107-2.png",
+      "C107-3.png",
+      "C107-4.png",
+      "C107-5.png"
+    ],
+    "placement": "Znak se postavlja na minimalnoj udaljenosti od 200 m prije mjesta preusmjeravanja prometa.",
+    "title": "Smjer preusmjeravanja prometa"
+  },
+  {
+    "code": "C108",
+    "image": "63018.png",
+    "meaning": "Označavaju broj i namjenu prometne trake, kad je zbog održavanja propusne moći ceste u području izvođenja radova, kratkotrajnog ograničenja ili oštećenja kolnika, promet uređen na takav način da se prometne trake namjenjuju određenoj vrsti vozila.",
+    "title": "Broj i namjena traka u privremenoj regulaciji",
+    "variants": [
+      "C108-1.png"
+    ]
+  },
+  {
+    "code": "C109",
+    "image": "63003.png",
+    "meaning": "Označava opće ograničenje dopuštene brzine u Republici Hrvatskoj prema vrsti ceste i obavezu paljenja kratkih svjetala kad je vozilo u prometu, ovisno o razdoblju računanja ljetnog vremena.",
+    "placement": "Znak se postavlja na ulazu u Republiku Hrvatsku, nakon graničnih prijelaza.",
+    "title": "Opća ograničenja brzine u Hrvatskoj"
+  },
+  {
+    "code": "C110",
+    "image": "62996.png",
+    "meaning": "Označava broj čvorišta autoceste, odnosno brze ceste.",
+    "title": "Broj čvorišta"
+  },
+  {
+    "code": "C111",
+    "image": "62990.png",
+    "meaning": "Označava broj međunarodne ceste.",
+    "title": "Broj međunarodne ceste"
+  },
+  {
+    "code": "C112",
+    "image": "62982.png",
+    "meaning": "Označava broj autoceste.",
+    "title": "Broj autoceste"
+  },
+  {
+    "code": "C113",
+    "image": "62973.png",
+    "meaning": "Označavaju broj državne ceste (C113), broj županijske ceste (C113-1) i broj lokalne ceste (C113-2).",
+    "variants": [
+      "C113-1.png",
+      "C113-2.png"
+    ],
+    "title": "Broj državne, županijske ili lokalne ceste"
+  },
+  {
+    "code": "C114",
+    "image": "62956.png",
+    "meaning": "Označava broj autoceste ili brze ceste te kilometar na kojem je znak postavljen.",
+    "placement": "Znak se postavlja s desne strane kolnika u smjeru vožnje ili u središnjem razdjelnom pojasu.",
+    "title": "Kilometarska oznaka autoceste ili brze ceste"
+  },
+  {
+    "code": "C115",
+    "image": "62949.png",
+    "meaning": "Označavaju kategoriju, broj, dionicu te kilometar javne ceste na kojoj je znak postavljen.",
+    "variants": [
+      "C115-1.png",
+      "C115-2.png"
+    ],
+    "placement": "Znakovi se u pravilu, postavljaju s desne strane kolnika u smjeru vožnje.",
+    "title": "Oznaka dionice i kilometra javne ceste"
+  },
+  {
+    "code": "C116",
+    "image": "62933.png",
+    "meaning": "Označava broj kraka čvorišta autoceste ili brze ceste te kilometar kraka čvorišta autoceste ili brze ceste na kojem je znak postavljen.",
+    "placement": "Znak se, u pravilu, postavlja s desne strane kolnika u smjeru vožnje.",
+    "title": "Kilometarska oznaka kraka čvorišta"
+  },
+  {
+    "code": "C117",
+    "image": "62925.png",
+    "meaning": "Označava biciklističku rutu koja je dio europske biciklističke rute »EuroVelo«.",
+    "placement": "Znak se postavlja na najmanjoj visini od 120 cm i to na početku biciklističke rute te nakon važnijih raskrižja, odnosno na svakom 5 km dionice kojom se vodi biciklistička ruta koja je dio europske biciklističke rute »EuroVelo«.",
+    "title": "EuroVelo biciklistička ruta"
+  },
+  {
+    "code": "C118",
+    "image": "62918.png",
+    "meaning": "Označava biciklističku rutu koja je razvrstana u osnovnu mrežu biciklističkih ruta Republike Hrvatske.",
+    "placement": "Znak se postavlja na najmanjoj visini od 120 cm i to na početku biciklističke rute te nakon važnijih raskrižja, odnosno na svakom 5 km dionice kojom se vodi biciklistička ruta, koja je razvrstana u osnovnu mrežu biciklističkih ruta Republike Hrvatske.",
+    "title": "Nacionalna biciklistička ruta"
+  },
+  {
+    "code": "C119",
+    "image": "62910.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem je zabranjen promet vozilima iz smjera prema kojem je okrenut znak.",
+    "placement": "Znak se postavlja na krakovima i odmorištima na autocestama ili brzim cestama.",
+    "title": "Zabrana prometa iz smjera nailaska"
+  },
+  {
+    "code": "C120",
+    "image": "62902.png",
+    "meaning": "Označava sigurnosni izlaz iz tunelske cijevi.",
+    "placement": "Znak se postavlja na bočne zidove neposredno kod vrata izlaza za slučaj opasnosti i to najmanje 2 m iznad visine pješačkog hodnika.",
+    "title": "Sigurnosni izlaz iz tunela"
+  },
+  {
+    "code": "C121",
+    "image": "62895.png",
+    "meaning": "Označava smjer prema najbližim sigurnosnim izlazima na bočnim zidovima tunela.",
+    "placement": "Dva najbliža puta za slučaj nužde moraju biti na bočnim zidovima označena znakom »smjer za izlaz u nuždi« (C121), na međusobnim udaljenostima od najviše 50 m, a na bočnom zidu na strani izlaza na udaljenosti od najviše 25 m i to s unutarnjom rasvjetom. Ukoliko je udaljenost postavljanja znaka s unutarnjom rasvjetom veća od 25 m, između dva takva znaka postavlja se znak izveden fotolumiscentnom folijom, koja emitira svjetlost u mraku najmanje 3 sata nakon nestanka rasvjete. Znakovi se na bočnim zidovima postavljaju na istim stacionažama.",
+    "title": "Smjer prema sigurnosnom izlazu"
+  },
+  {
+    "code": "C122",
+    "image": "62886.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem se obavlja kontrola brzine vozila.",
+    "title": "Kontrola brzine"
+  },
+  {
+    "code": "C123",
+    "image": "62880.png",
+    "meaning": "Označava cestu, odnosno dio ceste na kojem se obavlja nadzor prometa.",
+    "title": "Nadzor prometa"
+  },
+  {
+    "code": "C124",
+    "image": "62873.png",
+    "meaning": "Označava nacionalnu auto oznaku.",
+    "title": "Nacionalna oznaka vozila"
+  },
+  {
+    "code": "C125",
+    "image": "62864.png",
+    "meaning": "Označava ulazak ceste na prostor Republike Hrvatske.",
+    "title": "Ulazak u Republiku Hrvatsku"
+  },
+  {
+    "code": "C126",
+    "image": "62850.png",
+    "meaning": "Obavezan smjer za vozila prikazana na znaku.",
+    "variants": [
+      "C126-1.png",
+      "C126-2.png"
+    ],
+    "title": "Obvezni smjer za navedena vozila"
+  },
+  {
+    "code": "C127",
+    "image": "62839.png",
+    "meaning": "Obavezan smjer za vozila koja prevoze opasan teret.",
+    "variants": [
+      "C127-1.png",
+      "C127-2.png"
+    ],
+    "title": "Obvezni smjer za vozila s opasnim teretom"
+  },
+  {
+    "code": "C128",
+    "image": "62828.png",
+    "meaning": "Označava mjesto na cesti na kojem se nalazi prolaz namijenjen interventnim vozilima (vatrogasci, hitna pomoć i dr.). Znak obavještava vozače da na ili ispred interventnog prolaza nije dopušteno zaustavljanje i parkiranje.",
+    "placement": "Znak se može postaviti samo na lijevoj strani kolnika. Znak se postavlja ispred tunela koji imaju prolaz za interventna vozila.",
+    "title": "Prolaz za interventna vozila"
+  },
+  {
+    "code": "C129",
+    "image": "62823.png",
+    "meaning": "Označavaju način i smjer kretanja tokova putnika ovisno o porijeklu zemlje iz koje dolaze.",
+    "variants": [
+      "C129-1.png"
+    ],
+    "placement": "Posebni uvjeti za postavljanje znaka",
+    "title": "Usmjeravanje putnika prema zemlji polaska"
+  },
+  {
+    "code": "D01",
+    "image": "25963.png",
+    "meaning": "Najavljuje izlaz s autoceste ili brze ceste s oznakom izlaza.",
+    "placement": "Prometni znak se, u pravilu, postavlja na udaljenosti od 2000 m prije početka izlazne prometne trake s autoceste ili brze ceste.",
+    "title": "Najava izlaza"
+  },
+  {
+    "code": "D02",
+    "image": "25968.png",
+    "meaning": "Najavljuje interregionalno čvorište autocesta ili brzih cesta s oznakom čvorišta.",
+    "placement": "Prometni znak se, u pravilu, postavlja na udaljenosti od 2000 m prije početka izlazne prometne trake interregionalnog čvorišta autoceste ili brze ceste.",
+    "title": "Najava čvorišta"
+  },
+  {
+    "code": "D03",
+    "image": "25980.png",
+    "meaning": "Označavaju međusobni položaj, smjerove cesta, brojeve cesta te nazive mjesta do kojih vode ceste što se križaju.",
+    "variants": [
+      "D03-1.png",
+      "D03-2.png",
+      "D03-3.png"
+    ],
+    "placement": "Znak može sadržavati broj i oznaku ceste, »nacionalna auto oznaka« (C124) te simbol graničnog prijelaza.",
+    "title": "Smjerovi na raskrižju"
+  },
+  {
+    "code": "D04",
+    "image": "25991.png",
+    "meaning": "Označavaju ime izlaza ili izdvajanje na autocesti i cestama s raskrižjima u više razina.",
+    "variants": [
+      "D04-1.png",
+      "D04-2.png"
+    ],
+    "placement": "Znakovi D04 i D04-1 postavljaju se s desne strane kolnika, a znak D04-2 postavlja se na portalu iznad kolnika. Znak može sadržavati broj i oznaku ceste, »nacionalna auto oznaka« (C124) te simbol graničnog prijelaza.",
+    "title": "Naziv izlaza"
+  },
+  {
+    "code": "D05",
+    "image": "26188.png",
+    "meaning": "Označava smjer kretanja do naseljenih mjesta.",
+    "placement": "Znak može sadržavati broj i oznaku ceste, »nacionalna auto oznaka« (C124) te simbol graničnog prijelaza.",
+    "title": "Smjer prema naseljenim mjestima"
+  },
+  {
+    "code": "D06",
+    "image": "26249.png",
+    "meaning": "Označavaju smjer kretanja do naseljenih mjesta ispisanih na znaku.",
+    "variants": [
+      "D06-1.png"
+    ],
+    "placement": "Na znaku se može izvesti oznaka broja ceste, »nacionalna auto oznaka« (C124) te odgovarajući simbol. Na znaku se može izvesti oznaka broja ceste, »nacionalna auto oznaka« (C124) te odgovarajući simbol.",
+    "title": "Putokazna ploča"
+  },
+  {
+    "code": "D07",
+    "image": "26306.png",
+    "meaning": "Označava smjer ceste za naseljeno mjesto ispisano na znaku i udaljenost u kilometrima (osim u bijelom polju).",
+    "placement": "Znak može sadržavati broj i oznaku ceste, »nacionalna auto oznaka« (C124) te simbol graničnog prijelaza. Znak se postavlja na raskrižju na mjestu na kojem počinje cesta na koju se znak odnosi.",
+    "title": "Smjer i udaljenost do naselja"
+  },
+  {
+    "code": "D08",
+    "image": "26343.png",
+    "meaning": "Na autocesti i cesti s raskrižjima u više razina označavaju smjer kretanja do naseljenih mjesta ispisanih na znakovima.",
+    "variants": [
+      "D08-1.png",
+      "D08-2.png",
+      "D08-3.png"
+    ],
+    "placement": "Na znaku se može izvesti oznaka broja ceste, »nacionalna auto oznaka« (C124) te odgovarajući simbol. Znakovi se postavljaju na prilazima i u zoni raskrižja u više razina, dviju autocesta odnosno brzih cesta na mjestima na kojima počinje traka za usporenje vozila.",
+    "title": "Smjer na autocesti ili višerazinskom raskrižju"
+  },
+  {
+    "code": "D09",
+    "image": "26370.png",
+    "meaning": "Označava potvrdu smjera kretanja nakon prolaza raskrižja.",
+    "placement": "Znak se postavlja u pravilu na udaljenosti najviše 500 m od posljednjeg priključka. Znak može sadržavati broj i oznaku ceste, »nacionalna auto oznaka« (C124) te simbol graničnog prijelaza.",
+    "title": "Potvrda smjera"
+  },
+  {
+    "code": "E01",
+    "image": "26496.png",
+    "meaning": "Označava udaljenost između prometnog znaka uz koji je postavljena dopunska ploča i početka dijela ceste, odnosno mjesta na koje se znak odnosi.",
+    "title": "Udaljenost do mjesta na koje se znak odnosi"
+  },
+  {
+    "code": "E02",
+    "image": "26501.png",
+    "meaning": "Označavaju duljinu dijela ceste na kojem prijeti opasnost označena prometnim znakom, odnosno na kojem se primjenjuje izričita naredba označena znakom, ili na koji se odnosi sadržaj znaka uz koji se ističe dopunska ploča.",
+    "variants": [
+      "E02-1.png"
+    ],
+    "title": "Duljina dionice na koju se znak odnosi"
+  },
+  {
+    "code": "E03",
+    "image": "26515.png",
+    "meaning": "Označava udaljenost i smjer od prometnog znaka do objekta ili dijela ceste na koju se obavijest odnosi.",
+    "title": "Udaljenost i smjer do objekta"
+  },
+  {
+    "code": "E04",
+    "image": "26547.png",
+    "meaning": "Označavaju vrijeme za koje izričita naredba, odnosno obavijesti vrijede, ako ne vrijede neprekidno.",
+    "variants": [
+      "E04-1.png"
+    ],
+    "title": "Vrijeme primjene znaka"
+  },
+  {
+    "code": "E05",
+    "image": "26596.png",
+    "meaning": "Sadrži pobliže objašnjenje prometnog znaka riječima ili simbolom, ako to nije jasno određeno simbolom znaka.",
+    "title": "Dodatno objašnjenje znaka"
+  },
+  {
+    "code": "E06",
+    "image": "26603.png",
+    "meaning": "Sadrže simbole vrste vozila na koje se prometni znak odnosi.",
+    "variants": [
+      "E06-1.png",
+      "E06-2.png",
+      "E06-3.png",
+      "E06-4.png",
+      "E06-5.png",
+      "E06-6.png",
+      "E06-7.png",
+      "E06-8.png",
+      "E06-9.png",
+      "E06-10.png",
+      "E06-11.png",
+      "E06-12.png",
+      "E06-13.png",
+      "E06-14.png",
+      "E06-15.png",
+      "E06-16.png",
+      "E06-17.png"
+    ],
+    "title": "Vrsta vozila na koju se znak odnosi"
+  },
+  {
+    "code": "E07",
+    "image": "26621.png",
+    "meaning": "Označava najveću dopuštenu masu vozila na koju se izričita naredba odnosi.",
+    "title": "Najveća dopuštena masa vozila"
+  },
+  {
+    "code": "E08",
+    "image": "26629.png",
+    "meaning": "Označava uklanjanje vozila »paukom« na mjestima na kojima je parkiranje ili zaustavljanje vozila prometnim znakom zabranjeno.",
+    "title": "Uklanjanje vozila paukom"
+  },
+  {
+    "code": "E09",
+    "image": "26917.png",
+    "meaning": "Označavaju primjenu zabrane parkiranja ili zaustavljanja vozila do prometnog znaka, od prometnog znaka, odnosno s jedne ili druge strane prometnog znaka.",
+    "variants": [
+      "E09-1.png",
+      "E09-2.png",
+      "E09-3.png",
+      "E09-4.png",
+      "E09-5.png"
+    ],
+    "title": "Početak, kraj ili smjer zabrane parkiranja"
+  },
+  {
+    "code": "E10",
+    "image": "26938.png",
+    "meaning": "Označavaju položaj parkiranja vozila.",
+    "variants": [
+      "E10-1.png",
+      "E10-2.png",
+      "E10-3.png",
+      "E10-4.png",
+      "E10-5.png",
+      "E10-6.png",
+      "E10-7.png",
+      "E10-8.png"
+    ],
+    "title": "Položaj parkiranja"
+  },
+  {
+    "code": "E11",
+    "image": "26946.png",
+    "meaning": "Označava mjesto na kojem je parkiranje rezervirano za vozila osoba s invaliditetom ili blizinu ceste na kojoj se može pojaviti osoba sa invaliditetom u kolicima.",
+    "title": "Osobe s invaliditetom"
+  },
+  {
+    "code": "E12",
+    "image": "26954.png",
+    "meaning": "Označava mjesto na kojem je parkiranje rezervirano za određene korisnike.",
+    "title": "Parkiranje za određene korisnike"
+  },
+  {
+    "code": "E13",
+    "image": "26982.png",
+    "meaning": "Označavaju početak dijela ceste, odnosno mjesta na kojem postoji opasnost od neočekivanih meteoroloških uvjeta značajnih za sigurno odvijanje prometa (kiša, snijeg i dr.)",
+    "variants": [
+      "E13-1.png",
+      "E13-2.png",
+      "E13-3.png"
+    ],
+    "title": "Opasni vremenski uvjeti"
+  },
+  {
+    "code": "E14",
+    "image": "26991.png",
+    "meaning": "Označavaju položaj ceste s pravom prednosti.",
+    "variants": [
+      "E14-1.png"
+    ],
+    "title": "Položaj ceste s prednošću"
+  },
+  {
+    "code": "E15",
+    "image": "26996.png",
+    "meaning": "Označavaju blizinu dijela ceste na kojem se mogu pojaviti starije nemoćne osobe (E15) te slijepe osobe (E15-1).",
+    "variants": [
+      "E15-1.png"
+    ],
+    "title": "Starije ili slijepe osobe"
+  },
+  {
+    "code": "E16",
+    "image": "27003.png",
+    "meaning": "Označava početak dijela ceste na kojem se obavlja čišćenje snijega.",
+    "title": "Čišćenje snijega"
+  },
+  {
+    "code": "E17",
+    "image": "27022.png",
+    "meaning": "Objašnjavaju da se na cesti izvode radovi na održavanju cesta vezani uz izvođenje oznaka na kolniku (E17) ili košnju trave (E17-1).",
+    "variants": [
+      "E17-1.png"
+    ],
+    "title": "Radovi na održavanju ceste"
+  },
+  {
+    "code": "E18",
+    "image": "27042.png",
+    "meaning": "Objašnjava da je prometni znak kojemu je dodana dopunska ploča postavljen zbog kolotraga na kolniku.",
+    "title": "Kolotrazi"
+  },
+  {
+    "code": "E19",
+    "image": "27066.png",
+    "meaning": "Označava mjesto na cesti gdje se nalazi oprema za smirivanje prometa (izbočine).",
+    "title": "Izbočine za smirivanje prometa"
+  },
+  {
+    "code": "E20",
+    "image": "27079.png",
+    "meaning": "Označava prolaz za teretno motorno vozilo s izvan gabaritnim teretom.",
+    "title": "Prolaz za izvangabaritni teret"
+  },
+  {
+    "code": "E21",
+    "image": "27085.png",
+    "meaning": "Označava područje s povećanom koncentracijom opasnih tvari u zraku.",
+    "title": "Povećana koncentracija opasnih tvari"
+  },
+  {
+    "code": "E22",
+    "image": "27099.png",
+    "meaning": "Označava potrebu isključenja rada motora vozila zbog dužeg stajanja na mjestima gdje je promet reguliran svjetlosnim uređajima.",
+    "title": "Isključivanje motora pri stajanju"
+  },
+  {
+    "code": "E23",
+    "image": "27104.png",
+    "meaning": "Dopunska ploča »naplatni branik« označava zatvorenu voznu traku na naplatnoj postaji ceste.",
+    "title": "Naplatni branik"
+  }
+]

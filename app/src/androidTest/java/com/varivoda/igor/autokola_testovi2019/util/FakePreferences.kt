@@ -22,4 +22,11 @@ class FakePreferences: Preferences {
     override fun getSoundSwitch(): Boolean {
         return sound
     }
+    private var exam13Changes = false
+
+    override fun getExam13Changes(): Boolean = exam13Changes
+
+    override fun setExam13Changes(boolean: Boolean) {
+        exam13Changes = boolean
+    }
 }

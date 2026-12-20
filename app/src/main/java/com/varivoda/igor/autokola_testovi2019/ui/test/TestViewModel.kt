@@ -1,20 +1,26 @@
 package com.varivoda.igor.autokola_testovi2019.ui.test
 
 import android.os.CountDownTimer
+import android.os.SystemClock
 import android.text.format.DateUtils
 import androidx.lifecycle.*
 import com.varivoda.igor.autokola_testovi2019.data.entity.QuestionEntity
-import com.varivoda.igor.autokola_testovi2019.data.entity.TestEntity
+import com.varivoda.igor.autokola_testovi2019.data.entity.LearningAnswer
+import com.varivoda.igor.autokola_testovi2019.data.entity.LearningAttempt
+import com.varivoda.igor.autokola_testovi2019.data.entity.TestResultEntity
 import com.varivoda.igor.autokola_testovi2019.data.model.CheckboxState
 import com.varivoda.igor.autokola_testovi2019.data.model.ChoiceDTO
 import com.varivoda.igor.autokola_testovi2019.data.repo.MainRepositoryInterface
-import kotlinx.coroutines.CoroutineDispatcher
-import kotlinx.coroutines.Dispatchers
+import com.varivoda.igor.autokola_testovi2019.data.model.studyDay
+import com.varivoda.igor.autokola_testovi2019.data.repo.LearningRecorder
+import com.varivoda.igor.autokola_testovi2019.data.repo.StatisticsRepository
+import com.varivoda.igor.autokola_testovi2019.di.ServiceLocator
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
+import java.util.UUID
 
 class TestViewModel(
-    private val mainRepository: MainRepositoryInterface
+    private val mainRepository: MainRepositoryInterface,
+    private val statisticsRepository: StatisticsRepository
 ) : ViewModel() {
 
     companion object {
@@ -72,55 +78,159 @@ class TestViewModel(
 
 
 
-    fun onConfirmClicked() {
-        if(_rightAnswerShowing.value == false){
-            val correct =
-                questionList.find { it.ordinalNumber == currentQuestionId }?.correctAnswer?.split(",")
-            if (correct != null) {
-                _rightAnswerShowing.value = true
-                val first = if (_checkBoxState.value!!.firstChecked) "1" else "0"
-                val second = if (_checkBoxState.value!!.secondChecked) "1" else "0"
-                val third = if (_checkBoxState.value!!.thirdChecked) "1" else "0"
-                if (first == correct[0] && second == correct[1] && third == correct[2]) {
-                    totalPositiveAnswers++
-                    _questionResult.value = Pair("", totalPositiveAnswers)
-                } else {
-                    var corrects = ""
-                    if(correct[0] == "1") if(corrects.isEmpty()) corrects += "1" else corrects += ",1"
-                    if(correct[1] == "1") if(corrects.isEmpty()) corrects += "2" else corrects += ",2"
-                    if(correct[2] == "1") if(corrects.isEmpty()) corrects += "3" else corrects += ",3"
-                    _questionResult.value = Pair("Točan odgovor je pod $corrects", totalPositiveAnswers)
-                    if(currentQuestionId in listOf(20,21,22,23)){
-                        crossroadFailed = true
-                    }
-                }
-                _isLastQuestion.value = currentQuestionId == 38
-            }
-        }else{
-            _checkBoxState.value = CheckboxState(false, false, false)
+    val passed: Boolean
+        get() = totalPositiveAnswers > 33 && !crossroadFailed
 
+    private var activeSince: Long? = null
+    private var activeMillis = 0L
+    private var timedOut = false
+    private var examStarted = false
+    private var examFinished = false
+
+    private val recordedQuestionIds = mutableSetOf<Int>()
+
+    fun resumeLearning() {
+        if (
+            examStarted &&
+            !examFinished &&
+            !timedOut &&
+            activeSince == null
+        ) {
+            activeSince = SystemClock.elapsedRealtime()
+        }
+    }
+
+    fun pauseLearning() {
+        val started = activeSince ?: return
+
+        activeMillis += SystemClock.elapsedRealtime() - started
+        activeSince = null
+    }
+
+    fun onConfirmClicked() {
+
+        if (
+            !::timer.isInitialized ||
+            timedOut ||
+            examFinished ||
+            _showFinishState.value == true
+        ) return
+
+        val question = _currentQuestion.value?.first ?: return
+
+        if (_rightAnswerShowing.value == false) {
+
+            val state = _checkBoxState.value ?: return
+
+            val selected = listOf(
+                state.firstChecked,
+                state.secondChecked,
+                state.thirdChecked
+            )
+
+            val correctIndexes = question.correctAnswer
+                .split(",")
+                .map { it == "1" }
+
+            val correct = selected == correctIndexes
+
+            if (correct) {
+                totalPositiveAnswers++
+            } else if (currentQuestionId in 20..23) {
+                crossroadFailed = true
+            }
+
+            // SPREMANJE STATISTIKE PITANJA
+
+            if (recordedQuestionIds.add(question.databaseId)) {
+
+                ServiceLocator.applicationScope.launch {
+                    statisticsRepository.recordAnswer(
+                        questionId = question.databaseId,
+                        isCorrect = correct
+                    )
+                }
+            }
+
+            _rightAnswerShowing.value = true
+
+            val answers = correctIndexes
+                .mapIndexedNotNull { index, value ->
+                    (index + 1).takeIf { value }
+                }
+                .joinToString(",")
+
+            _questionResult.value = Pair(
+                if (correct) "" else "Točan odgovor je pod $answers",
+                totalPositiveAnswers
+            )
+
+            if (currentQuestionId == questionList.size) {
+                _isLastQuestion.value = true
+            }
+
+        } else if (currentQuestionId == questionList.size) {
+
+            timer.cancel()
+
+            finishLearning(passed)
+
+            _showFinishState.value = true
+
+        } else {
+
+            _checkBoxState.value = CheckboxState()
 
             currentQuestionId++
-            if(currentQuestionId > 38){
-                _showFinishState.value = true
-                if(::timer.isInitialized){
-                    timer.cancel()
-                }
-            }else{
-                showCurrentQuestion()
-            }
+
+            showCurrentQuestion()
         }
+    }
 
+    private fun finishLearning(passed: Boolean) {
 
+        if (!examStarted || examFinished) return
 
+        examFinished = true
 
+        pauseLearning()
+
+        val testId = questionList.firstOrNull()?.testId ?: return
+
+        val result = TestResultEntity(
+            testId = testId,
+
+            correctAnswers = totalPositiveAnswers,
+
+            incorrectAnswers = (
+                    recordedQuestionIds.size - totalPositiveAnswers
+                    ).coerceAtLeast(0),
+
+            earnedPoints = totalPositiveAnswers,
+
+            totalPoints = questionList.size,
+
+            isPassed = passed,
+
+            durationInSeconds = activeMillis / 1000L,
+
+            completedAt = System.currentTimeMillis()
+        )
+
+        ServiceLocator.applicationScope.launch {
+            statisticsRepository.saveTestResult(result)
+        }
     }
 
     override fun onCleared() {
-        super.onCleared()
-        if(::timer.isInitialized){
+
+        pauseLearning()
+
+        if (::timer.isInitialized) {
             timer.cancel()
         }
+
+        super.onCleared()
     }
 
     fun getQuestionListForTestId(testId: Int) {
@@ -164,25 +274,84 @@ class TestViewModel(
         _showFinishState.value = null
     }
 
-    fun startExam(){
+    fun startExam() {
+
+        if (
+            ::timer.isInitialized ||
+            questionList.isEmpty()
+        ) return
+
+        examStarted = true
+        examFinished = false
+        timedOut = false
+
+        activeMillis = 0L
+        activeSince = null
+
+        recordedQuestionIds.clear()
+
+        resumeLearning()
+
         timer = object : CountDownTimer(
-            COUNTDOWN_TIME *
-             45
-            , ONE_SECOND
+            COUNTDOWN_TIME * 45,
+            ONE_SECOND
         ) {
+
             override fun onTick(millisUntilFinished: Long) {
-                _currentTime.value = millisUntilFinished / ONE_SECOND
+
+                _currentTime.value =
+                    millisUntilFinished / ONE_SECOND
             }
 
             override fun onFinish() {
+
+                timedOut = true
+
+                finishLearning(passed = false)
+
                 _currentTime.value = DONE
             }
-
         }
+
+        _currentTime.value = COUNTDOWN_TIME * 45 / ONE_SECOND
+
         timer.start()
     }
 
 
+    val answeredQuestionsCount: Int
+        get() = recordedQuestionIds.size
+
+    val incorrectAnswersCount: Int
+        get() = (answeredQuestionsCount - totalPositiveAnswers)
+            .coerceAtLeast(0)
+
+    fun onAnswerSelected(index: Int, checked: Boolean) {
+
+        if (
+            !examStarted ||
+            examFinished ||
+            timedOut ||
+            _rightAnswerShowing.value == true
+        ) return
+
+        val previousState = _checkBoxState.value ?: return
+
+        val newState = CheckboxState().apply {
+
+            firstChecked = previousState.firstChecked
+            secondChecked = previousState.secondChecked
+            thirdChecked = previousState.thirdChecked
+
+            when (index) {
+                0 -> firstChecked = checked
+                1 -> secondChecked = checked
+                2 -> thirdChecked = checked
+            }
+        }
+
+        _checkBoxState.value = newState
+    }
 
 
 }

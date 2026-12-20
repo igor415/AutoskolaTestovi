@@ -4,5 +4,6 @@
     <string name="next_question">Iduće pitanje</string>
     <string name="confirm">Potvrdi</string>
     <string name="close_exam">Završi test</string>
-
+    <string name="interstitial_ad">ca-app-pub-3757299167176644/1907639899</string>
+    <string name="native_ad_id">ca-app-pub-3757299167176644/3446408378</string>
 </resources>

@@ -8,9 +8,8 @@ import com.varivoda.igor.autokola_testovi2019.getOrAwaitValue
 import com.varivoda.igor.autokola_testovi2019.ui.home.HomeViewModel
 import junit.framework.Assert.assertEquals
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.test.pauseDispatcher
-import kotlinx.coroutines.test.resumeDispatcher
-import kotlinx.coroutines.test.runBlockingTest
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -39,21 +38,20 @@ class HomeViewModelTest {
     }
 
     @Test
-    fun whenNoTestReturnEmptyList() = mainCoroutineRule.runBlockingTest{
+    fun whenNoTestReturnEmptyList() = runTest(mainCoroutineRule.dispatcher) {
         homeViewModel.getAllTests()
+        runCurrent()
         assertEquals(homeViewModel.allTests.getOrAwaitValue().size, 0)
     }
 
     @Test
-    fun whenThereAreTestsReturnList() = mainCoroutineRule.runBlockingTest{
+    fun whenThereAreTestsReturnList() = runTest(mainCoroutineRule.dispatcher) {
         fakeMainRepository.setTestsList(listOf(TestEntity(1),TestEntity(2)))
-
-        mainCoroutineRule.pauseDispatcher()
 
         homeViewModel.getAllTests()
         assertEquals(homeViewModel.testsLoading.value, true)
 
-        mainCoroutineRule.resumeDispatcher()
+        runCurrent()
 
         assertEquals(homeViewModel.testsLoading.value, false)
     }

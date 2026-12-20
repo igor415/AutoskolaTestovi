@@ -7,16 +7,30 @@ import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import com.varivoda.igor.autokola_testovi2019.data.dao.QuestionDao
+import com.varivoda.igor.autokola_testovi2019.data.dao.StatisticsDao
 import com.varivoda.igor.autokola_testovi2019.data.dao.TestDao
+import com.varivoda.igor.autokola_testovi2019.data.entity.DailyActivityEntity
+import com.varivoda.igor.autokola_testovi2019.data.entity.LearningAnswer
+import com.varivoda.igor.autokola_testovi2019.data.entity.LearningAttempt
 import com.varivoda.igor.autokola_testovi2019.data.entity.QuestionEntity
+import com.varivoda.igor.autokola_testovi2019.data.entity.QuestionStatisticsEntity
 import com.varivoda.igor.autokola_testovi2019.data.entity.TestEntity
+import com.varivoda.igor.autokola_testovi2019.data.entity.TestResultEntity
 import com.varivoda.igor.autokola_testovi2019.data.model.InitialDatabaseData
 
-@Database(entities = [TestEntity::class, QuestionEntity::class], version = 9, exportSchema = false)
+@Database(
+    entities = [TestEntity::class, QuestionEntity::class,
+        QuestionStatisticsEntity::class,
+        TestResultEntity::class,
+        DailyActivityEntity::class],
+    version = 10,
+    exportSchema = false
+)
 abstract class AppDatabase : RoomDatabase() {
 
     abstract val testDao: TestDao
     abstract val questionDao: QuestionDao
+    abstract val statisticsDao: StatisticsDao
 
     companion object {
         // Add missing catalog entries and apply the seven corrections for version 9.
@@ -41,6 +55,54 @@ abstract class AppDatabase : RoomDatabase() {
             }
         }
 
+        val MIGRATION_9_10 = object : Migration(9, 10) {
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+
+                db.execSQL(
+                    """
+            CREATE TABLE IF NOT EXISTS question_statistics (
+                questionId INTEGER NOT NULL,
+                correctCount INTEGER NOT NULL,
+                incorrectCount INTEGER NOT NULL,
+                consecutiveCorrectCount INTEGER NOT NULL,
+                lastAnswerCorrect INTEGER,
+                lastAnsweredAt INTEGER NOT NULL,
+                PRIMARY KEY (questionId)
+            )
+            """.trimIndent()
+                )
+
+                db.execSQL(
+                    """
+            CREATE TABLE IF NOT EXISTS test_results (
+                id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                testId INTEGER NOT NULL,
+                correctAnswers INTEGER NOT NULL,
+                incorrectAnswers INTEGER NOT NULL,
+                earnedPoints INTEGER NOT NULL,
+                totalPoints INTEGER NOT NULL,
+                isPassed INTEGER NOT NULL,
+                durationInSeconds INTEGER NOT NULL,
+                completedAt INTEGER NOT NULL
+            )
+            """.trimIndent()
+                )
+
+                db.execSQL(
+                    """
+            CREATE TABLE IF NOT EXISTS daily_activity (
+                date TEXT NOT NULL,
+                answeredQuestions INTEGER NOT NULL,
+                correctAnswers INTEGER NOT NULL,
+                incorrectAnswers INTEGER NOT NULL,
+                PRIMARY KEY (date)
+            )
+            """.trimIndent()
+                )
+            }
+        }
+
         @Volatile
         private var INSTANCE: AppDatabase? = null
 
@@ -61,7 +123,7 @@ abstract class AppDatabase : RoomDatabase() {
 
 
                     })
-                        .addMigrations(MIGRATION_8_9)
+                        .addMigrations(MIGRATION_8_9, MIGRATION_9_10)
                         .fallbackToDestructiveMigration()
                         .build()
                     INSTANCE = instance

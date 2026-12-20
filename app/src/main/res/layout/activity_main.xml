@@ -74,14 +74,14 @@
 
 
             <RelativeLayout
-                android:id="@+id/adviceLinear"
+                android:id="@+id/testsLinear"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:orientation="horizontal">
 
                 <androidx.cardview.widget.CardView
-                    android:id="@+id/adviceParent"
+                    android:id="@+id/testsParent"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_centerInParent="true"
@@ -93,17 +93,17 @@
                     app:cardElevation="0dp">
 
                     <TextView
-                        android:id="@+id/advice"
+                        android:id="@+id/tests"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:drawableStart="@drawable/ic_advice_image"
+                        android:drawableStart="@drawable/ic_tests"
                         android:drawablePadding="6dp"
                         android:gravity="center"
                         android:paddingStart="11dp"
                         android:paddingTop="12dp"
                         android:paddingEnd="11dp"
                         android:paddingBottom="12dp"
-                        android:text="Savjeti"
+                        android:text="@string/tab_tests"
                         android:textSize="13sp"
                         android:textColor="@color/bottomBarUnselectedColor"
                         tools:ignore="UseCompatTextViewDrawableXml" />

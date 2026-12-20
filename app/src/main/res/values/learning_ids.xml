@@ -1,0 +1,4 @@
+<resources>
+    <item type="id" name="learning_search" />
+    <item type="id" name="learning_list" />
+</resources>

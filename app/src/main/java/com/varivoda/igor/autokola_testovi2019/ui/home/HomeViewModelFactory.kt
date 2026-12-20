@@ -2,17 +2,30 @@ package com.varivoda.igor.autokola_testovi2019.ui.home
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import androidx.work.WorkManager
+import com.varivoda.igor.autokola_testovi2019.data.pref.Preferences
 import com.varivoda.igor.autokola_testovi2019.data.repo.MainRepositoryInterface
-import kotlinx.coroutines.CoroutineDispatcher
+import com.varivoda.igor.autokola_testovi2019.data.repo.StatisticsRepository
 
-@Suppress("UNCHECKED_CAST")
-class HomeViewModelFactory(private val mainRepositoryInterface: MainRepositoryInterface,
-                            private val workManager: WorkManager): ViewModelProvider.NewInstanceFactory() {
-    override fun <T : ViewModel> create(modelClass: Class<T>): T {
-        if(modelClass.isAssignableFrom(HomeViewModel::class.java)){
-            return HomeViewModel(mainRepositoryInterface, workManager) as T
+class HomeViewModelFactory(
+    private val mainRepository: MainRepositoryInterface,
+    private val statisticsRepository: StatisticsRepository,
+    private val preferences: Preferences
+) : ViewModelProvider.Factory {
+
+    @Suppress("UNCHECKED_CAST")
+    override fun <T : ViewModel> create(
+        modelClass: Class<T>
+    ): T {
+
+        if (modelClass.isAssignableFrom(HomeViewModel::class.java)) {
+
+            return HomeViewModel(
+                mainRepository = mainRepository,
+                statisticsRepository = statisticsRepository,
+                preferences = preferences
+            ) as T
         }
-        throw UnsupportedOperationException("")
+
+        throw IllegalArgumentException("Unknown ViewModel class")
     }
 }

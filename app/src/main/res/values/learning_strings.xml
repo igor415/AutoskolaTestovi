@@ -1,0 +1,7 @@
+<resources>
+    <string name="tab_tests">Testovi</string>
+    <string name="learning_signs">Prometni znakovi</string>
+    <string name="learning_mistakes">Moje pogreške</string>
+    <string name="learning_statistics">Statistika</string>
+    <string name="learning_advice">Savjeti</string>
+</resources>

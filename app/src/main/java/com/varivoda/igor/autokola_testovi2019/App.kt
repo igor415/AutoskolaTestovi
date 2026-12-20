@@ -6,6 +6,7 @@ import androidx.work.*
 import com.google.android.gms.ads.MobileAds
 import com.varivoda.igor.autokola_testovi2019.data.pref.Preferences
 import com.varivoda.igor.autokola_testovi2019.data.repo.MainRepositoryInterface
+import com.varivoda.igor.autokola_testovi2019.data.repo.StatisticsRepository
 import com.varivoda.igor.autokola_testovi2019.di.ServiceLocator
 import com.varivoda.igor.autokola_testovi2019.notifications.NotificationWorker
 import timber.log.Timber
@@ -18,6 +19,9 @@ class App: Application() {
     }
     val mainRepository: MainRepositoryInterface
         get() = ServiceLocator.provideMainRepository(this)
+    val statisticsRepository: StatisticsRepository
+        get() = ServiceLocator.provideStatisticsRepository(this)
+
     val preferences: Preferences
         get() = ServiceLocator.providePreferences(this.applicationContext)
     val workManager: WorkManager
@@ -27,7 +31,7 @@ class App: Application() {
         super.onCreate()
         setUpRecurringWork()
         Timber.plant(Timber.DebugTree())
-        MobileAds.initialize(this) {}
+
        /* AppCompatDelegate.setDefaultNightMode(
             AppCompatDelegate.MODE_NIGHT_YES);*/
         /*workManager.enqueue(

@@ -1,0 +1,214 @@
+[
+  {
+    "id": 1,
+    "title": "Pozivanje hitne pomoći",
+    "icon": "PHONE",
+    "description": "Pravodobno obavijesti hitne službe.",
+    "steps": [
+      "Procijeni opasnosti.",
+      "Nazovi 112 i uključi zvučnik ako je moguće.",
+      "Navedi mjesto, događaj, broj i stanje unesrećenih.",
+      "Slijedi upute dispečera."
+    ],
+    "warning": "Ne prekidaj poziv bez upute dispečera.",
+    "imageResource": null
+  },
+  {
+    "id": 2,
+    "title": "Sigurnost mjesta nesreće",
+    "icon": "CAR",
+    "description": "Spriječi dodatno ozljeđivanje.",
+    "steps": [
+      "Zaustavi se na sigurnom mjestu.",
+      "Procijeni promet, vatru i druge opasnosti.",
+      "Pozovi pomoć i pristupi samo ako je sigurno."
+    ],
+    "warning": "Ne izlazi pred vozila u pokretu.",
+    "imageResource": null
+  },
+  {
+    "id": 3,
+    "title": "Provjera svijesti i disanja",
+    "icon": "HEART",
+    "description": "Prepoznaj potrebu za oživljavanjem.",
+    "steps": [
+      "Provjeri sigurnost i obrati se osobi glasno, nježno dodirni rame.",
+      "Ako ne reagira, pozovi 112 na zvučnik.",
+      "Otvori disni put i provjeri normalno disanje najviše 10 sekundi.",
+      "Ako ne diše normalno, započni KPR."
+    ],
+    "warning": "Povremeni hropci nisu normalno disanje.",
+    "imageResource": null
+  },
+  {
+    "id": 4,
+    "title": "Oživljavanje odrasle osobe",
+    "icon": "HEART",
+    "description": "KPR kod osobe koja ne reagira i ne diše normalno.",
+    "steps": [
+      "Nazovi 112 na zvučnik i zatraži AED.",
+      "Polozi osobu na leđa na čvrstu podlogu.",
+      "Pritišći sredinu prsnog koša 100–120 puta u minuti, dubinom 5–6 cm, uz potpuno otpuštanje pritiska.",
+      "Ako si osposobljen, izmjenjuj 30 pritisaka i 2 upuha; inace neprekidno pritiskaj prsni koš.",
+      "Upotrijebi AED čim je dostupan i slijedi njegove upute."
+    ],
+    "warning": "Nastavi do preuzimanja od hitne službe, pojave normalnog disanja ili nemogućnosti sigurnog nastavka.",
+    "imageResource": null
+  },
+  {
+    "id": 5,
+    "title": "Uporaba AED uređaja",
+    "icon": "AED",
+    "description": "Automatski vanjski defibrilator pomaze kod srčanog zastoja.",
+    "steps": [
+      "Uključi AED i slijedi glasovne upute.",
+      "Zalijepi elektrode na ogoljeni prsni koš prema crtezu na njima.",
+      "Ne dodiruj osobu tijekom analize i isporuke šoka.",
+      "Odmah nastavi KPR prema uputama uređaja."
+    ],
+    "warning": "Ne odgađaj KPR dok čekaš AED.",
+    "imageResource": null
+  },
+  {
+    "id": 6,
+    "title": "Bočni položaj",
+    "icon": "PERSON",
+    "description": "Za osobu smanjene svijesti koja normalno diše, bez znakova traume.",
+    "steps": [
+      "Pozovi 112.",
+      "Blizu ruku postavi u stranu, a drugu prisloni uz obraz.",
+      "Savij udaljeno koljeno i pažljivo okreni osobu prema sebi.",
+      "Namjesti glavu tako da disni put ostane otvoren.",
+      "Stalno prati disanje."
+    ],
+    "warning": "Kod traume ne primjenjuj rutinski bočni položaj. Ako disanje postane abnormalno, započni KPR.",
+    "imageResource": null
+  },
+  {
+    "id": 7,
+    "title": "Zaustavljanje jakog krvarenja",
+    "icon": "BLOOD",
+    "description": "Brzo zaustavljanje gubitka krvi.",
+    "steps": [
+      "Pozovi 112.",
+      "Ako su dostupne, koristi zaštitne rukavice.",
+      "Snažno pritisni ranu gazom ili čistom tkaninom.",
+      "Održavaj pritisak i slijedi upute dispečera."
+    ],
+    "warning": "Kod životno ugrožavajućeg krvarenja iz uda koje se ne zaustavlja pritiskom moze biti potreban podvez; slijedi upute dispečera.",
+    "imageResource": null
+  },
+  {
+    "id": 8,
+    "title": "Gušenje odrasle osobe",
+    "icon": "WIND",
+    "description": "Pomoc kod zapreke u disnom putu.",
+    "steps": [
+      "Ako osoba učinkovito kašlje, potici kašalj.",
+      "Ako ne moze učinkovito kašljati, zadaj do pet udaraca između lopatica.",
+      "Ako ne pomogne, primijeni do pet potisaka u trbuh.",
+      "Ako zapreka ostaje, pozovi 112 i izmjenjuj postupke.",
+      "Ako izgubi svijest, započni KPR."
+    ],
+    "warning": "Ne pretražuj usta prstima naslijepo. Nakon potisaka u trbuh potreban je liječnički pregled.",
+    "imageResource": null
+  },
+  {
+    "id": 9,
+    "title": "Toplinske opekline",
+    "icon": "FIRE",
+    "description": "Ohladi ozlijeđeno područje.",
+    "steps": [
+      "Ukloni izvor topline ako je sigurno.",
+      "Hladi opeklinu hladnom do mlakom tekućom vodom 20 minuta.",
+      "Ukloni nakit i odjeću koja nije zalijepljena.",
+      "Labavo prekrij čistim neljepljivim pokrovom."
+    ],
+    "warning": "Ne koristi led ni kreme. Spriječi pothlađivanje; kod ozbiljnih opeklina nazovi 112.",
+    "imageResource": null
+  },
+  {
+    "id": 10,
+    "title": "Sumnja na prijelom",
+    "icon": "BONE",
+    "description": "Spriječi nepotrebno pomicanje ozlijeđenog uda.",
+    "steps": [
+      "Ostavi ud u zatečenom položaju.",
+      "Podupri ga mekanim materijalom bez prisilnog pomicanja.",
+      "Kod otvorene rane prekrij je čistim pokrovom.",
+      "Zatraži medicinsku pomoć."
+    ],
+    "warning": "Ne namjestaj kost i ne guraj je natrag u ranu.",
+    "imageResource": null
+  },
+  {
+    "id": 11,
+    "title": "Sumnja na ozljedu kralježnice",
+    "icon": "BONE",
+    "description": "Ograničavanje nepotrebnih pokreta.",
+    "steps": [
+      "Pozovi 112.",
+      "Zamoli svjesnu osobu da miruje.",
+      "Ne pomiči osobu bez potrebe.",
+      "Prati svijest i disanje."
+    ],
+    "warning": "Održavanje disnog puta i oživljavanje imaju prednost; slijedi upute dispečera.",
+    "imageResource": null
+  },
+  {
+    "id": 12,
+    "title": "Pomoć kod šoka",
+    "icon": "HEART",
+    "description": "Prepoznaj ozbiljno pogoršanje stanja.",
+    "steps": [
+      "Pozovi 112.",
+      "Zaustavi vidljivo jako krvarenje.",
+      "Ostavi osobu u sigurnom položaju koji odgovara ozljedama i disanju.",
+      "Zaštiti je od hladnoće i prati stanje."
+    ],
+    "warning": "Ne daj hranu ni piće.",
+    "imageResource": null
+  },
+  {
+    "id": 13,
+    "title": "Zbrinjavanje manje rane",
+    "icon": "BANDAGE",
+    "description": "Zaštiti površinsku ozljedu.",
+    "steps": [
+      "Operi ruke i koristi rukavice ako su dostupne.",
+      "Zaustavi manje krvarenje pritiskom.",
+      "Isperi površinsku ranu čistom vodom.",
+      "Prekrij sterilnim pokrovom."
+    ],
+    "warning": "Duboke, jako onečišćene ili ugrizne rane zahtijevaju medicinsku procjenu.",
+    "imageResource": null
+  },
+  {
+    "id": 14,
+    "title": "Strano tijelo u rani",
+    "icon": "BANDAGE",
+    "description": "Spriječi dodatnu ozljedu.",
+    "steps": [
+      "Ne vadi zabodeni predmet.",
+      "Pritisni oko rane, ne izravno na predmet.",
+      "Podupri predmet mekanim zavojima bez pomicanja.",
+      "Pozovi hitnu pomoć kod ozbiljne ozljede."
+    ],
+    "warning": "Ne guraj predmet dublje.",
+    "imageResource": null
+  },
+  {
+    "id": 15,
+    "title": "Sumnja na otrovanje",
+    "icon": "WARNING",
+    "description": "Sigurna pomoć kod izlaganja otrovu.",
+    "steps": [
+      "Ne izlaži se otrovu.",
+      "Prekini izlaganje samo ako je sigurno.",
+      "Nazovi 112 kod ozbiljnih simptoma ili sumnje na teško otrovanje.",
+      "Pripremi podatke o tvari i slijedi stručne upute."
+    ],
+    "warning": "Ne izazivaj povraćanje i ne daj sredstva za neutralizaciju na svoju ruku.",
+    "imageResource": null
+  }
+]

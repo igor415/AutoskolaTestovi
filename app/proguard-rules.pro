@@ -1,5 +1,5 @@
 # Disable code optimization
--dontoptimize
+#-dontoptimize
 
 
 # Preserve metadata
